@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <root>
-    <date-generated>2026-10-18T00:35:03+03:00</date-generated>
+    <date-generated>2026-12-15T20:19:12+02:00</date-generated>
     <contacts>
         <name_company>Rivermead Global Egypt</name_company>
         <name_first>Anni</name_first>
@@ -17,11 +17,14 @@
             <locality>Hurghada</locality>
             <sublocality_1>Al Hilal</sublocality_1>
         </geo>
+        <date>
+            <creation>2026-10-18T00:35:03+03:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
         <desc>
             <interior>
                 <bedrooms>0</bedrooms>
                 <size_s_total_metric>40</size_s_total_metric>
-                <floor>0</floor>
             </interior>
             <annex>
                 <header>
@@ -42,7 +45,15 @@
                 </sale>
             </price>
         </deal>
-    <media><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image></media></ad>
+        <media>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image>
+        </media>
+    </ad>
     <ad>
         <deal_type>sale</deal_type>
         <property_type>life_housing_apartment</property_type>
@@ -52,11 +63,14 @@
             <locality>Hurghada</locality>
             <sublocality_1>Al Hilal</sublocality_1>
         </geo>
+        <date>
+            <creation>2026-10-18T00:35:03+03:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
         <desc>
             <interior>
                 <bedrooms>0</bedrooms>
                 <size_s_total_metric>35</size_s_total_metric>
-                <floor>0</floor>
             </interior>
             <annex>
                 <header>
@@ -77,7 +91,15 @@
                 </sale>
             </price>
         </deal>
-    <media><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image></media></ad>
+        <media>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image>
+        </media>
+    </ad>
     <ad>
         <deal_type>sale</deal_type>
         <property_type>life_housing_apartment</property_type>
@@ -87,6 +109,10 @@
             <locality>Hurghada</locality>
             <sublocality_1>Al Hilal</sublocality_1>
         </geo>
+        <date>
+            <creation>2026-10-18T00:35:03+03:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
         <desc>
             <interior>
                 <bedrooms>0</bedrooms>
@@ -112,7 +138,15 @@
                 </sale>
             </price>
         </deal>
-    <media><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image></media></ad>
+        <media>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image>
+        </media>
+    </ad>
     <ad>
         <deal_type>sale</deal_type>
         <property_type>life_housing_apartment</property_type>
@@ -122,6 +156,10 @@
             <locality>Hurghada</locality>
             <sublocality_1>Al Hilal</sublocality_1>
         </geo>
+        <date>
+            <creation>2026-10-18T00:35:03+03:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
         <desc>
             <interior>
                 <bedrooms>0</bedrooms>
@@ -147,7 +185,15 @@
                 </sale>
             </price>
         </deal>
-    <media><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image></media></ad>
+        <media>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image>
+        </media>
+    </ad>
     <ad>
         <deal_type>sale</deal_type>
         <property_type>life_housing_apartment</property_type>
@@ -157,6 +203,10 @@
             <locality>Hurghada</locality>
             <sublocality_1>Al Hilal</sublocality_1>
         </geo>
+        <date>
+            <creation>2026-10-18T00:35:03+03:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
         <desc>
             <interior>
                 <bedrooms>1</bedrooms>
@@ -182,7 +232,15 @@
                 </sale>
             </price>
         </deal>
-    <media><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image></media></ad>
+        <media>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image>
+        </media>
+    </ad>
     <ad>
         <deal_type>sale</deal_type>
         <property_type>life_housing_apartment</property_type>
@@ -192,6 +250,10 @@
             <locality>Hurghada</locality>
             <sublocality_1>Al Hilal</sublocality_1>
         </geo>
+        <date>
+            <creation>2026-10-18T00:35:03+03:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
         <desc>
             <interior>
                 <bedrooms>1</bedrooms>
@@ -217,5 +279,3577 @@
                 </sale>
             </price>
         </deal>
-    <media><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image></media></ad>
+        <media>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/7.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/10.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/11.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/13.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/2.jpg</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/5.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Majra B33-206</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+            <sublocality_1>Al Ahyaa</sublocality_1>
+        </geo>
+        <date>
+            <creation>2026-12-14T00:00:00+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>81</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>MAJRA Resort, Hurghada | 81 m² resale studio with pool and Red Sea views</en>
+                </header>
+                <text>
+                    <en>MAJRA Resort studio B33-206 in Al Ahyaa, Hurghada. This resale studio in Building B33 measures 81 m² and overlooks the pool and the Red Sea. The December 2026 offer quoted fully finished handover within six months. List price EGP 7,695,000. Full payment EGP 5,001,750 after a 35% discount. Maintenance EGP 769,500 is additional under each plan. The one-year price is EGP 5,386,500 in four equal payments. The two-year price is EGP 6,156,000 in eight equal payments. The three-year price is EGP 6,540,750 with 25% down. Images show the project. Contact Rivermead for the unit plan and current written terms. Prices and payment plans may change.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>7695000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://rivermeadglobalegypt.com/storage/301/conversions/IMG-20231115-WA0050khg-w1200.webp</image>
+            <image>https://rivermeadglobalegypt.com/storage/188/conversions/IMG-20231115-WA0049-w1200.webp</image>
+            <image>https://rivermeadglobalegypt.com/storage/198/conversions/IMG-20231115-WA0050-w1200.webp</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Marvento F441</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+            <sublocality_1>Al Ahyaa</sublocality_1>
+        </geo>
+        <date>
+            <creation>2026-12-13T23:43:58+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>58</size_s_total_metric>
+                <floor>5</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Marvento Beach Resort, Al Ahyaa | 58 m² one-bedroom apartment with sea and pool views</en>
+                </header>
+                <text>
+                    <en>Apartment F441 in Building F, level 5, at Marvento Beach Resort in Al Ahyaa, Hurghada. The 58 m² layout has one separate bedroom and sea and pool views. The resort is under construction, with project handover targeted for January 2029. Planned facilities include a private sandy beach, sky pool, water park, gym and spa. List price EGP 6,490,000. Quoted instalment offer EGP 5,900,000, or EGP 4,425,000 for full payment. Four years: EGP 590,000 down and 16 quarterly instalments of EGP 331,875. Five years: EGP 885,000 down, then ten quarterly instalments of EGP 277,300 and ten of EGP 224,200, or EGP 1,180,000 down and twenty quarterly instalments of EGP 236,000. Additional maintenance EGP 649,000. Images show the project. Prices and payment plans may change.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6490000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://rivermeadglobalegypt.com/storage/1343/conversions/WhatsApp-Image-2026-01-27-at-11.07.31-w1200.webp</image>
+            <image>https://rivermeadglobalegypt.com/storage/1293/conversions/Unbenannt2-w800.webp</image>
+            <image>https://rivermeadglobalegypt.com/storage/1294/conversions/WhatsApp-Image-2026-01-27-at-11.07.33-w1200.webp</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Sevana A225</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+            <sublocality_1>Al Hilal</sublocality_1>
+        </geo>
+        <date>
+            <creation>2026-12-13T23:07:43+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>51</size_s_total_metric>
+                <floor>2</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Sevana Residential Resort, El Helal, Hurghada | 51 m² one-bedroom sea-view apartment</en>
+                </header>
+                <text>
+                    <en>Apartment A225 is on the second floor of Building A at Sevana Residential Resort in El Helal, Hurghada, Red Sea Governorate. It has a separate bedroom, an open-plan kitchen and living area, a balcony and panoramic sea views. The resort is under construction. Plans include private beach access, three pools and a gym. List price EGP 6,375,000 or EGP 125,000 per m². Full payment is EGP 5,100,000 after a 20% discount. Four years: EGP 1,593,750 down, then 48 monthly instalments of approximately EGP 99,609.38 or 16 quarterly instalments of approximately EGP 298,828.13. Five years: EGP 1,912,500 down, then 60 monthly instalments of EGP 74,375 or 20 quarterly instalments of EGP 223,125. Contact Rivermead for the unit plan, handover date and maintenance fee. Prices and payment plans may change.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6375000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9l/d7bbc86da574493bdff5f1accb9336fd-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9l/71ee0ac7214632505c25074e2a10f047-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>5003</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-11T21:48:36+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>3</bedrooms>
+                <size_s_total_metric>137</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Three-bedroom garden apartment at Holidays Park, Hurghada</en>
+                </header>
+                <text>
+                    <en>Unit 5003 is a ground-floor apartment with three bedrooms, a private garden and a side view of the pool at Holidays Park on Village Road, Hurghada. The sales offer lists 137 m² and the floor plan shows 122 m². The private garden is separate. Please confirm the contractual area and garden dimensions before reserving.
+
+The quoted list price is EGP 11,862,500. Pay 35% upfront and the balance over 24 months, or 50% upfront and the balance over 36 months. Maintenance is 10%. Please ask for the current cash offer and handover date.
+
+The resort plans include swimming pools, an aqua park and on-site security. Prices and payment plans may change. Availability is subject to confirmation</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>11862500</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9h/49cb4974688228b1edaa157ffbfae8a7-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>C1205</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-11T21:48:36+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>118</size_s_total_metric>
+                <floor>2</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>One-bedroom apartment in Atlantis II, El Hadaba</en>
+                </header>
+                <text>
+                    <en>Unit C1205 is on the second floor of Atlantis II in El Hadaba, Hurghada. It has a separate bedroom, a pool view and planned fully finished interiors. The sales list states 118 m² and the floor plan shows 111 m². Please confirm the contractual area before reserving. The project plans include swimming pools, a gym and shops.
+
+The exact list price is EGP 6,502,980. Pay 20% upfront (EGP 1,300,596) and spread the balance over five years. Full payment is EGP 5,202,384 after a 20% cash discount. Please ask for the maintenance fee and handover date.
+
+Prices and payment plans may change. Availability is subject to confirmation</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6502980</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9w/caadd7562d81ac0bf57980e24e37664b-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>A1306</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-11T21:48:36+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>95</size_s_total_metric>
+                <floor>3</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>One-bedroom apartment on the 3rd floor, Atlantis I, Hurghada</en>
+                </header>
+                <text>
+                    <en>From the third floor of Atlantis I in El Hadaba, Hurghada, this apartment looks over the pool. Unit A1306 has one separate bedroom. The sales list gives a gross area of 95 m², while the floor plan shows 90 m². Please ask for the contractual area before reserving. Planned facilities include pools, a gym and landscaped gardens.
+
+The exact list price is EGP 5,791,960. Pay EGP 1,158,392 upfront and the balance over four years, or pay EGP 4,633,568 in full with the 20% cash discount. Maintenance of EGP 579,196 is due at handover. Phase I handover is targeted for Q3 2027.
+
+Prices and payment plans may change. Availability is subject to confirmation</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>5791960</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c93/5d3311c6ec4b14184fb24711845f1983-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Sea Line S116</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Safaga</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:53:14+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>60</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Two-bedroom apartment with side sea view at Sea Line, Abu Soma</en>
+                </header>
+                <text>
+                    <en>Unit S116 at Sea Line in Abu Soma, Safaga, is offered as a 60 m² two-bedroom apartment with side sea views. Expected project handover in 2027. The living area separates two bedrooms. Three pools, a gym and spa are planned. List price EGP 4,311,149 (approx. EUR 71,780 / GBP 60,023). Cash after 25% discount EGP 3,233,361.75 (approx. EUR 53,835 / GBP 45,017). The five-year plan starts with 5% down and another 5% after six months, approximately EGP 215,557 each. If the balance is divided into 20 equal quarterly payments, each would be about EGP 194,002. The exact schedule is confirmed at reservation. Separate maintenance fee EGP 431,114.90. Banque Misr conversion dated 29 November 2026.
+
+Prices and payment plans may change.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>4311149</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9m/f0e4c25f95f3c8f56e9d847500c29352-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Biscay T136</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Safaga</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:53:05+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>3</bedrooms>
+                <size_s_total_metric>112</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Three-bedroom apartment with sea view in Biscay, Ras Abu Soma</en>
+                </header>
+                <text>
+                    <en>At Biscay in Ras Abu Soma near Safaga, unit T136 has three bedrooms, one bathroom and a direct sea view. Handover is targeted for six months after contract signing. Biscay T136 offers 112 m², 3 bedrooms and direct sea view. The sandy beach is approximately 450 m in front of the resort. Planned facilities include a large pool, two children's pools, a gym, spa, sky lounge, restaurants, shops, parking and 24/7 security. The images feature the project.
+
+List price: EGP 7,900,000. Cash price after a 10% discount: EGP 7,110,000 (approx. EUR 118,900 / GBP 99,200, indicative as of 30 November 2026). Instalment options: 10% down over two years, 15% over three years, 25% over four years, 30% over five years, or 50% over six years. Separate maintenance deposit on delivery: EGP 790,000.
+
+Prices and payment plans may change.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>7900000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c99/daf9624b78a7693ed99903dc46bd6a1d-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c99/589cdfdc31b2f9e879360f63e58c612d-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Blue Crest A-241</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:51:01+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>90</size_s_total_metric>
+                <floor>2</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Two-bedroom apartment with sea and pool views</en>
+                </header>
+                <text>
+                    <en>Unit A-241 is a 90 m² two-bedroom apartment on the second floor of Building A in El Hadaba, near Sheraton Road, Hurghada. The unit schedule lists pool and direct sea views. The 16 November 2026 unit list quotes EGP 4,950,000 (approx. EUR 84,624 at the 6 December rate). Ask for the unit-specific cash quote. Project options are 15% down over three years, 20% over four years or 25% over five years, with quarterly payments. Maintenance EGP 396,000 six months before handover. Buildings A and B are targeted for late 2027–2028. Confirm the exact handover date and availability before reservation. Images show the project. Prices and terms may change.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>4950000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c95/453e6094d19a308c410bddb0522f79e4-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c95/cd0ac8b874f01b79b591d3ed52a27bf5-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Trivana B2</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:45:49+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>81</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>One-bedroom apartment with terrace at Trivana Compound</en>
+                </header>
+                <text>
+                    <en>Unit B2 at Trivana Compound on Magawish Road, Hurghada, offers an 81 m² street-facing apartment at pool level and a separate 15 m² private terrace. List price EGP 4,959,000 (about EUR 84,900 or GBP 70,800). Cash price EGP 4,215,150. Payment options are 35% down (EGP 1,735,650) with 24 monthly instalments of about EGP 134,306 or 50% down (EGP 2,479,500) with 36 monthly instalments of EGP 68,875. Maintenance EGP 495,900. The project schedule quoted December 2026. Ask for the current status, unit handover date and terms in writing.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>4959000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5b/033178bd8d19a94eb1055b70bc19c8de-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>La Mora 2-103</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:44:23+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>60</size_s_total_metric>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>First-floor street-facing studio in Arabia, Hurghada</en>
+                </header>
+                <text>
+                    <en>Unit 2-103 is a 60 m² first-floor studio facing the main street in Arabia, Al Zahabia, Hurghada. Planned facilities include pools, an aqua park and a gym. List price EGP 3,720,000 (about EUR 63,700 or GBP 53,100). Cash price EGP 2,976,000. Choose 30% down (EGP 1,116,000) and 36 monthly payments of about EGP 72,333, or 40% down (EGP 1,488,000) and 48 monthly payments of EGP 46,500. Building 2 targets Q4 2027. Maintenance EGP 372,000. Confirm current availability and terms before reservation.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3720000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5z/1b9341203ee05475b4abaebdf23e9324-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Aurora Palace A108</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:34:29+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>126</size_s_total_metric>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>First-floor apartment with 2 bedrooms at Aurora Palace</en>
+                </header>
+                <text>
+                    <en>Under construction. The first-floor, 126 m² apartment A108 offers two bedrooms and a pool view at Aurora Palace in Magawish. Planned facilities include pools, a gym and a spa. The 6 December offer lists EGP 6,174,000 (approx. €105,700 / £88,200). The graphic shows indicative cash and instalment options; confirm the cash discount and the specific payment schedule for A108 in writing before reserving. Planned project handover is at the end of 2028; the project brochure lists a 10% maintenance contribution at handover. Contact Rivermead Global Egypt for current terms, the floor plan and viewings: +20 110 070 7185 or +20 100 138 5145. Prices and payment plans may change.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6174000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5k/1803e3a8b680e05ad9ce3e37a560a7d9-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Long Beach E1-2-3</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:32:38+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>63.42</size_s_total_metric>
+                <floor>2</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Under construction studio, 63 m², in Hurghada</en>
+                </header>
+                <text>
+                    <en>Under construction. Phase 3 unit E1-2-3 is a second-floor studio of approx. 63 m² (63.42 m² on the payment schedule; 63.82 m² on the plan) with an additional 34.88 m² roof area. Long Beach Residence is on Sahl Hasheesh Road in southern Hurghada. Residents can use the beach at the resort across the road under the project terms. Instalment price EGP 5,915,819 (approx. €101,400 / £84,600); full-payment quote EGP 4,732,655 (20% off). Interest-free plans: 15% down over four years, or 25% down over five years. Maintenance EGP 473,266 separately. Current availability, handover timing and contractual area on request. Rivermead Global Egypt: +20 110 070 7185 or +20 100 138 5145.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>5915819</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5x/98cd32f208cd4575d09d54208867aaaf-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5x/93ff933a3e3d023e671aa386621d35b8-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Long Beach A1-0-1</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:32:29+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>79.07</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Ground-floor 1-bedroom corner apartment under construction at Long Beach Residence</en>
+                </header>
+                <text>
+                    <en>Under construction. Phase 3 unit A1-0-1 is a ground-floor one-bedroom corner apartment. The quoted 79.07 m² gross includes both terraces. Long Beach Residence is on Sahl Hasheesh Road in southern Hurghada, opposite Long Beach Resort, where residents can use the beach under the project terms. Instalment price EGP 6,325,885 (approx. €108,400 / £90,500); full-payment quote EGP 5,060,708 (20% off). Interest-free options: 15% down and 16 quarters, or 25% down and 20 quarters. Maintenance EGP 506,071 separately. Current instalment dates, handover and availability on request. Rivermead Global Egypt: +20 110 070 7185 or +20 100 138 5145.
+
+The portal’s whole-square-metre area field is rounded. The area stated above is the figure in the unit documents.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6325885</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5l/0cb86b6434308171bdf6867f1e6322b0-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5l/02082d5f07e631269b836f6a53e6a18f-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Marvento F236</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:31:50+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>36</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Studio under construction at Marvento Beach Resort in Hurghada</en>
+                </header>
+                <text>
+                    <en>Under construction. F236 is a 36 m² studio on level three of Building F at Marvento Beach Resort, with pool view stated in the unit offer. The unit sheet lists EGP 3,465,000 (approx. €59,237 at the 6 December reference rate). The same sheet showed a launch offer at EGP 3,150,000 and a full-payment quote of EGP 2,362,500; ask if those figures and instalment options are still available. Separate maintenance listed at EGP 346,500. Planned amenities include a sandy beach, pools, water park, spa, gym, restaurants and security. Project rendering, not the view from the studio. Confirm the handover date and terms with Rivermead Global Egypt: +20 110 070 7185 or +20 100 138 5145.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3465000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c52/ee0030c3a692a8507c215a129466d540-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Hayat C502</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:31:42+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>58</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>One-bedroom apartment at Hayat Beach Resort, Hurghada</en>
+                </header>
+                <text>
+                    <en>Under construction. C502 is a one-bedroom apartment with 58 m² gross and pool and sea views in the inventory. List price EGP 3,944,000 (approx. €67,425 at the 6 December reference rate). The quoted five-year plan starts with 15% down (EGP 591,600), then ten quarterly instalments of EGP 197,200 and ten of EGP 138,040; request the current due dates. Separate maintenance contribution EGP 394,400. The brochure targets December 2028; the exact unit handover and level are on request. Hayat Beach Resort in Al Ahyaa plans beachfront access, nine pools including two heated pools, a water park, shops, gym, spa and private marina. Images are project visualisations, not the unit’s exact view. Rivermead Global Egypt: +20 110 070 7185 or +20 100 138 5145. Prices, payment terms, availability and handover must be confirmed in writing before reserving.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3944000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5s/f132dec44bfe3e19dbce210449eec992-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Hayat G503</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:31:15+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>58</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>One-bedroom apartment under construction with sea and pool view</en>
+                </header>
+                <text>
+                    <en>Under construction. G503 has one bedroom and 58 m² gross, with a pool and sea view as listed. The November inventory lists EGP 4,205,000 (approx. €71,887 at the 6 December reference rate). It quoted EGP 3,153,750 for payment in full under an earlier individual offer. Request a new written cash quote rather than relying on the earlier discount. The quoted maintenance contribution is EGP 420,500, due three months before handover. Project handover target: December 2028. Hayat Beach Resort in Al Ahyaa plans beachfront access, nine pools including two heated pools, a water park, shops, gym, spa and private marina. Images are project visualisations, not the unit’s exact view. Rivermead Global Egypt: +20 110 070 7185 or +20 100 138 5145. Prices, payment terms, availability and handover must be confirmed in writing before reserving.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>4205000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c56/af03133db7b30e9155a9fc2187c5c4a3-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Scandic A407</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:21:09+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>60</size_s_total_metric>
+                <floor>4</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Studio on the fourth floor at Scandic Beach Resort, Hurghada</en>
+                </header>
+                <text>
+                    <en>Studio A407 has approximately 60 m² on the fourth floor with a city view. Scandic Beach Resort in Arabia is complete and has direct access to the beach and an on-site pool. Ask us to confirm individual handover.
+
+The instalment price is EGP 5,786,661 (approx. EUR 99,200 / GBP 82,800). Pay EGP 1,735,998 down (30%), then twelve quarterly payments over three years at 0% interest. The cash price after 20% discount is EGP 4,629,329 (approx. EUR 79,400 / GBP 66,200). Allow 12% maintenance and EGP 10,000 in total for the electricity and water meters. Payment dates are subject to confirmation.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>5786661</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5r/16c2131c68b24232ac623cb9b05d9474-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Florenza O302</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:20:52+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>59.4</size_s_total_metric>
+                <floor>3</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Apartment with 1 bedroom at Florenza Khamsin Resort</en>
+                </header>
+                <text>
+                    <en>Unit O302 at Florenza Khamsin has 59.4 m², one separate bedroom and a balcony. The resort in Arabia is complete. Contact us for the individual handover date.
+
+List price EGP 4,266,826 (approx. EUR 73,100 / GBP 61,000). Pay 30% up front and the balance in twelve interest-free quarterly payments over three years. The cash price after 20% discount is EGP 3,413,461 (approx. EUR 58,500 / GBP 48,800). Annual maintenance is EGP 13,000 and there is a one-off EGP 10,000 combined charge for electricity and water meters.
+
+The portal’s whole-square-metre area field is rounded. The area stated above is the figure in the unit documents.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>4266826</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c54/4e91b57c7e70b8a04b209565f24911bd-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c54/2616d37014f473cc1731f377a75541d7-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c54/2361f67d84b8c03ce2d469d5342f9666-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Florenza O311</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:20:42+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>34</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>3</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Studio 34 m² in Florenza Khamsin Resort</en>
+                </header>
+                <text>
+                    <en>Unit O311 is an approximately 34 m² studio in the completed Florenza Khamsin Resort in Arabia. Ask Rivermead to confirm the unit handover date or arrange a viewing.
+
+The instalment price is EGP 2,100,000 (approx. EUR 36,000 / GBP 30,000). Pay 50% up front and the balance in eight interest-free quarterly instalments over two years. The cash price is EGP 1,890,000 after a 10% discount (approx. EUR 32,400 / GBP 27,000). Annual maintenance is EGP 10,000. The electricity and water meters cost a combined EGP 10,000 as a one-off charge.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2100000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5n/61bb404d5ad813158df66184b0168b8e-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5n/4f6883d49f03e83e0b765bdccac741dd-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5n/5a593173f1e50ecb675b82b7225045a4-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Sevana AG15</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+            <sublocality_1>Al Hilal</sublocality_1>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:59:58+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>60</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>One-bedroom apartment in Hurghada with panoramic sea views</en>
+                </header>
+                <text>
+                    <en>Unit AG15 in Building A is a 60 m² ground-floor apartment at SEVANA Residential Resort in Hurghada with a separate bedroom and panoramic sea views. A private beach with direct Red Sea access is planned. Ask us to confirm the current handover date and maintenance fee.
+
+The list price is EGP 6,900,000 (approx. EUR 117,100 / GBP 97,700). Paying in cash after the 20% discount costs EGP 5,520,000 (approx. EUR 93,700 / GBP 78,100). Two interest-free plans are offered: 25% down (EGP 1,725,000) plus 16 quarterly payments of EGP 323,437.50 over four years, or 30% down (EGP 2,070,000) plus 20 quarterly payments of EGP 241,500 over five years.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6900000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c58/75873b6df684b7eb746b39a5aaff1dc7-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Gloria G06</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:59:26+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>40</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Ground-floor studio, 40 m², with side sea view</en>
+                </header>
+                <text>
+                    <en>Unit G06 is a 40 m² ground-floor studio with a side sea view. A private beach with a lounge and two pools, one of them heated, are planned at Gloria Boutique Hotel in Hurghada. Handover is expected in mid-2028.
+
+The list price is EGP 4,000,000. Pay EGP 3,000,000 in cash after the 25% discount. The interest-free three-year plan calls for EGP 800,000 down (20%) and 12 quarterly instalments of approximately EGP 266,667. A maintenance charge of EGP 400,000 is due at handover.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>4000000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c57/05adb6ab03edf83e995b8c6186008683-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Aurora Palace B110</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:57:23+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>86</size_s_total_metric>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>First-floor apartment with 2 bedrooms at Aurora Palace</en>
+                </header>
+                <text>
+                    <en>Unit B110 is an 86 m² first-floor home with an open kitchen and a view of the planned heated pool. The project on Al Village Road plans two adult pools, two children’s pools, a gym, spa, shops, lifts and security. The site plan shows the location of the unit.
+
+List price EGP 4,128,400 (approx. EUR 70,200 / GBP 58,600). Quoted cash price EGP 3,302,000 (approx. EUR 56,200 / GBP 46,900), advertised with a 20% discount. For the four-year plan, pay approximately EGP 825,600 down, followed by 16 quarterly instalments of approximately EGP 206,400. Instalment figures are rounded. Project handover is planned for 2028. Maintenance is 10% at handover.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>4128400</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5d/dc0149b4fa27d487593fc48379800aee-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5d/0c09ac549b2114a81bace5c0f051316b-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Platinum 455</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:54:56+00:00</creation>
+            <updated>2026-12-15T20:19:12+02:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>55</size_s_total_metric>
+                <floor>4</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Studio 55 m² on the 4th Floor at Platinum Resort</en>
+                </header>
+                <text>
+                    <en>Studio 455 offers 55 m² gross on the fourth floor. The open living, cooking and sleeping space is shown on the unit floor plan. The photos show the development, including its pool courtyard. The plans include pools, a children’s area and a retail arcade on Tourist Villages Road. Access to Gravity Beach is subject to membership and contract terms.
+
+Price EGP 3,993,000 (approx. EUR 68,400 / GBP 57,100). Pay 25% down (EGP 998,250), followed by ten quarterly instalments of EGP 299,475. The additional 8% maintenance deposit is EGP 319,440. Contact us for the unit handover date and a cash quotation.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3993000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5m/73ce55438094b9b2e40b86ff957a7f2d-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5m/afeb16699d8e1abeca8a7d260119bd3e-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5m/5d50a5c67ba7144189944d9bf04d112b-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5m/d4869f6f6b79b8e6b24f83cdc5719808-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5m/db2c055e5246bdc623624245a54829a1-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5m/15822ba1cc6eab86ddcfc0480c2c9808-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-AURORAPALACE-A410</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-14T00:12:50+00:00</creation>
+            <updated>2026-12-14T00:12:50+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>51</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>4</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>51 m² gross / Bruttofläche | Aurora Palace A-410, mountain-view studio, Hurghada</en>
+                </header>
+                <text>
+                    <en>The area shown is the gross area per the supplier, not net interior area. / Die Flächenangabe ist die Bruttofläche laut Anbieter, keine Nettofläche.
+Exact list price: EGP 2,406,537 (rounded only in the portal’s price field). / Exakter Listenpreis: 2,406,537 EGP (nur im Preisfeld gerundet).
+
+EN | Off-plan studio A-410, Block A, fourth floor in Aurora Palace, Magawish, Hurghada. Mountain view, 1 bathroom and kitchen area by the entrance. Developer price list dated 12 Dec 2026. Current cash discount, instalment plan and maintenance on request. Planned heated pool, children’s pool, gym and spa. Q2 2028 is the project target; not a guaranteed unit handover. Project illustrations, not photos from this studio.
+
+DE | Neubaustudio A-410, Haus A, 4. OG im Aurora Palace, Magawish, Hurghada. Bergblick, eigenes Bad und Küchenbereich am Eingang. Preisliste vom 12.12.2026. Barrabatt, Ratenplan und Wartungsgebühr auf Anfrage. Geplant: beheizter Pool, Kinderpool, Fitness und Spa. Projektziel Q2 2028, kein zugesagter Einheitstermin. Projektvisualisierungen, keine Fotos aus dem Studio.
+
+Written confirmation of current availability, price and unit handover on request. / Aktuelle Verfügbarkeit, Konditionen und Einheitstermin auf Anfrage</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2406500</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9b/f6cf8fa638cf077e6655f6462bf71227-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9b/c5568e6f62459fdc1571d8df922cc7c0-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9b/aeb00ea78e7028754b8596c3d08bebd5-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-ATLANTISII-C1308</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-14T00:11:05+00:00</creation>
+            <updated>2026-12-14T00:11:05+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>105</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>3</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>105 m² gross / Bruttofläche | Atlantis II C1308, rear view, Hurghada</en>
+                </header>
+                <text>
+                    <en>The area shown is the gross area per the supplier, not net interior area. / Die Flächenangabe ist die Bruttofläche laut Anbieter, keine Nettofläche.
+Exact list price: EGP 5,101,425 (rounded only in the portal’s price field). / Exakter Listenpreis: 5,101,425 EGP (nur im Preisfeld gerundet).
+
+EN | Off-plan 1-bedroom apartment C1308, Building C1, third floor, rear-facing, 1 bathroom and open-plan kitchen, El Hadaba, Hurghada. Dated 24 Nov 2026: 20% down (EGP 1,020,285), remaining balance over five years. Indicative cash comparison EGP 4,081,140 (20%); request a written quote. Maintenance and payment dates on request. Phase II project target 2028; not a guaranteed unit handover. Planned pools, fitness facilities and shops.
+
+DE | Neubauwohnung C1308, Haus C1, 3. OG, nach hinten ausgerichtet, 1 Schlafzimmer, 1 Bad und offene Küche, El Hadaba, Hurghada. Angebot vom 24.11.2026: 20 % Anzahlung (1,020,285 EGP), Rest über fünf Jahre. Barpreisbeispiel 4,081,140 EGP (20 %), schriftliches Angebot auf Anfrage. Wartungsgebühr und Fälligkeiten auf Anfrage. Projektziel Phase II 2028, ohne Zusage für diese Einheit. Geplant: Pools, Fitness und Geschäfte.
+
+Written confirmation of current availability, price and unit handover on request. / Aktuelle Verfügbarkeit, Konditionen und Einheitstermin auf Anfrage</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>5101400</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9z/34870860aabc34437c1095e34fe2f4cd-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-TRENTA-B104</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-14T00:06:50+00:00</creation>
+            <updated>2026-12-14T00:06:50+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>67</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>67 m² gross / Bruttofläche | Trenta Residence B104, pool view, Hurghada</en>
+                </header>
+                <text>
+                    <en>The area shown is the gross area per the supplier, not net interior area. / Die Flächenangabe ist die Bruttofläche laut Anbieter, keine Nettofläche.
+Exact list price: EGP 3,097,946 (rounded only in the portal’s price field). / Exakter Listenpreis: 3.097.946 EGP (nur im Preisfeld gerundet).
+
+EN | Off-plan one-bedroom apartment, first floor, 1 bathroom and pool-facing terrace, Arabia, Hurghada. 3 Dec 2026 offer: full payment EGP 2,633,254 (15% less); 40% down and balance over three years (approx. EGP 154,897 per quarter). Maintenance 8% of original price at handover. Project target 18 months from contract plus six months’ grace. Planned pool, rooftop jacuzzi and children’s play area. Project images, not the unit’s exact view.
+
+DE | Neubauwohnung B104 in Arabia, Hurghada, 1. OG, 1 Schlafzimmer, 1 Bad und Poolterrasse. Angebot vom 03.12.2026: Barpreis 2.633.254 EGP (15 % Nachlass), 40 % Anzahlung und Raten über drei Jahre (ca. 154.897 EGP/Quartal). Wartungsgebühr 8 % des ursprünglichen Preises bei Übergabe. Geplantes Projektziel 18 Monate nach Vertrag plus sechs Monate Toleranz. Projektbilder, kein Nachweis des konkreten Ausblicks.
+
+Written confirmation of current availability, price and unit handover on request. / Aktuelle Verfügbarkeit, Konditionen und Einheitstermin auf Anfrage</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3097900</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9q/4a1531294bae824e7e63d33c26bcef3a-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9q/b1e606a7334b422fbf504b63ebf30384-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Aqua Orgwan D202</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+            <sublocality_1>Al Ahyaa</sublocality_1>
+        </geo>
+        <date>
+            <creation>2026-12-13T23:46:25+00:00</creation>
+            <updated>2026-12-13T23:46:25+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>30</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>Aqua Orgwan, Al Ahyaa | 30 m² studio with balcony</en>
+                </header>
+                <text>
+                    <en>Ground-floor studio D202 in Aqua Orgwan, Al Ahyaa, Hurghada. The 30 m² studio has a rear-facing balcony and is offered fully finished at handover. Two pools and landscaped grounds are planned. Published list price EUR 34,360, equivalent to approximately EGP 2,027,535 at the offer rate. Pay 35% down (EUR 12,026), then 30 monthly instalments of approximately EUR 744.47. Full payment EUR 20,616 after a 40% discount. Maintenance is 8% every five years, with the due date to be confirmed. Target project handover July 2028. Prices, payment plans and availability are subject to confirmation.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2027500</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9g/ca32ccf6202ef7b27a12f1830ef59da5-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>ORO-180</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-12T22:37:43+00:00</creation>
+            <updated>2026-12-12T22:37:43+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>47</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Under construction: ORO Beach studio 180 in Al Ahyaa, Hurghada</en>
+                </header>
+                <text>
+                    <en>Studio 180 at ORO Beach Resort in Al Ahyaa, Hurghada: 47 m², first floor, rear-facing with a separate bathroom. The resort is under construction. Q2 2027 is the project target; please ask for the contractual handover of this unit.
+
+Exact list price: 3,014,110 EGP (the portal displays a rounded amount). Full payment: 2,411,288 EGP. Project maintenance: 10%, separately at handover. Ask for the current two- to four-year instalment options and availability. Project plans include beach access, swimming pools, gym and spa. Images show project renders and construction progress, not the exact view from the studio.
+
+Contact Rivermead Global Egypt for the marked floor plan and a viewing</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3014100</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9t/a5aeca953d237cae539f5d999dad3d3e-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9t/aadb5ad9325fc85c1878a4d841e2503c-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9t/d88fca6dc44853dcd53ffab3d4cfe4ec-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-HOLIDAYSPARK-5102</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-12T10:55:40+00:00</creation>
+            <updated>2026-12-12T10:55:40+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>91</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>1</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Two-bedroom apartment with side pool view at Holidays Park Resort, Hurghada</en>
+                </header>
+                <text>
+                    <en>Handover for this unit is awaiting confirmation. Apartment 5102 at Holidays Park Resort has 91 m² on the first floor, with a living area, two bedrooms, one bathroom and a side pool view. The resort is on Village Road in Hurghada, near Senzo Mall. Its plans include swimming pools, an aqua park and children’s play areas. The photos show the project.
+
+The instalment price is EGP 6,370,000. A 35% down payment (EGP 2,229,500) gives a 24-month term. A 50% down payment (EGP 3,185,000) gives a 36-month term. With the 15% cash discount, the full-payment price is EGP 5,414,500. The one-time maintenance deposit is EGP 637,000. Any euro figure is indicative. The EGP price applies. Prices and payment plans may change.
+
+Contact Rivermead Global Egypt to arrange a viewing</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6370000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9n/329ec4878d8ab8ce642675a254930249-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9n/a647a1e3754619749ffd70ae108362b5-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9n/4777cc389f18e00993f8ef6c37e87bfd-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9n/abbf2231e6dca3afe02bf1d62027e31e-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>D101</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-11T21:52:00+00:00</creation>
+            <updated>2026-12-11T21:52:00+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>53</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>Studio with a balcony and pool view at Amarina Soul, Magawish</en>
+                </header>
+                <text>
+                    <en>This 53 m² ground-floor studio in Building D at Amarina Soul in Magawish, Hurghada, has a kitchenette by the entrance and a living area opening onto a balcony overlooking the pool.
+
+The list price for D101 is EGP 2,862,000. The project payment plan starts with 15% down and the balance over five years. Maintenance is an additional EGP 286,200. The project targets handover in 2029.
+
+The images show project renderings and the D101 floor plan. Planned amenities include swimming pools, landscaped courtyards and outdoor seating. Prices and payment plans may change. Availability is subject to confirmation</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2862000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9d/01193104bc540d73511111b8669abedd-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9d/f921cf480af2418e92daa8c51d3c6abe-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9d/d9278f0b4295dbd0b353afb53fe9f4e4-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c9d/ae28978ecbdc90f01e8b69a26003fe61-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>B103</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-11T21:43:05+00:00</creation>
+            <updated>2026-12-11T21:43:05+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>63</size_s_total_metric>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>One-bedroom apartment at Trenta Residence in Arabia, Hurghada</en>
+                </header>
+                <text>
+                    <en>B103 is a first-floor apartment on Talateen Street in Arabia, Hurghada. The 63 m² layout has one separate bedroom and a street view. The apartment will be delivered fully finished. Plans include a courtyard pool, a rooftop terrace with a jacuzzi, lifts, shops and a children's play area.
+
+The exact instalment price is EGP 3,066,651. Pay 40% upfront (EGP 1,226,660.40) and the balance over three years. Full payment is EGP 2,606,653 after a 15% discount. A one-time maintenance fee of 8% of the original price is due at handover.
+
+Handover is planned within 18 months of signing, with a further six-month contractual grace period. The portal price is rounded to the nearest EGP 100. Prices and payment plans may change. Please ask for the current availability and floor plan</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3066700</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9f/aa40b2508f9c8a5c5bc029a1f02ec34f-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Aqua Orgwan D528</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:48:23+00:00</creation>
+            <updated>2026-12-10T23:48:23+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>3</bedrooms>
+                <size_s_total_metric>110</size_s_total_metric>
+                <floor>3</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Three-bedroom pool-view apartment at Aqua Orgwan, Al Ahyaa</en>
+                </header>
+                <text>
+                    <en>Under construction. Apartment D528 is a 110 m² three-bedroom home on the third floor at Aqua Orgwan in Al Ahyaa; the unit list specifies a pool view. The December price list shows €89,491 and €53,694 for payment in full. The project instalment option starts at 35% down over 30 months; confirm the current written schedule and availability. Planned completion: end of July 2028. The project documents list maintenance at 8% of the purchase amount at handover and every five years, plus a one-off €500 for utility meters at handover. The photo shows the project under construction, not the view from D528. Contact Rivermead Global Egypt: +20 110 070 7185 or +20 100 138 5145. Prices and terms may change. The contractual asking price is in euros. The EGP amount displayed is an approximate conversion at EGP 58.4942 per EUR on 6 December 2026.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>5234700</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c9c/daa2138a3eb1c3439378b0307783d683-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Aqua Orgwan A101</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:46:24+00:00</creation>
+            <updated>2026-12-10T23:46:24+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>40</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Pool-level studio at Aqua Orgwan Resort in Al Ahyaa</en>
+                </header>
+                <text>
+                    <en>Under construction. Studio A101 offers 40 m² at pool level with a pool view, as shown in the unit list. Aqua Orgwan is in Al Ahyaa, Hurghada. The current December price list quotes €46,958 or €28,175 for payment in full; current availability and payment terms must be confirmed before reserving. The project documents list 8% maintenance based on the amount paid at handover and every five years, plus a one-time €500 for utility meters at handover. Project completion is planned for the end of July 2028; confirm the date for A101 in writing. The image shows construction at the resort, not the interior or view from this studio. Contact Rivermead Global Egypt: +20 110 070 7185 or +20 100 138 5145. Prices and terms may change. The contractual asking price is in euros. The EGP amount displayed is an approximate conversion at EGP 58.4942 per EUR on 6 December 2026.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2746800</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c91/c754a9d2e51f1b1e964c583497c49a2d-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Solaria 104</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:44:13+00:00</creation>
+            <updated>2026-12-10T23:44:13+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>57</size_s_total_metric>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>First-floor apartment with balcony at Solaria, Hurghada</en>
+                </header>
+                <text>
+                    <en>Solaria 104 is a 57 m² one-bedroom apartment with a balcony and a separate bathroom near Sheraton Street. List price EGP 3,192,000 (approx. EUR 54,250 or GBP 45,358). Cash price EGP 2,713,200. The three-year plan starts with EGP 957,600 down, followed by 12 quarterly payments of EGP 186,200. Maintenance EGP 255,360 before handover. The project targets delivery within two years of contract. Confirm the handover date and availability for this unit. Prices and payment plans may change.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3192000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5q/b70b1b1e80d068fdaa6d47beee271da5-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5q/658851963d338df3f9174087e13ec346-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>ORO Beach 188</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:32:49+00:00</creation>
+            <updated>2026-12-10T23:32:49+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>46</size_s_total_metric>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>First-floor side sea view studio at ORO Beach, Al Ahyaa</en>
+                </header>
+                <text>
+                    <en>Under construction. Ask for the contractual handover date for Unit 188. The project-wide target is Q2 2027 and is not a guaranteed date for this studio.
+
+ORO Beach Resort, Al Ahyaa, Hurghada. Studio 188, 46 m² on the first floor, with a side sea view, kitchenette and separate bathroom. Planned facilities include private beach access, pools, gym and spa.
+
+List price EGP 3,116,960 (approx. EUR 52,974 / GBP 44,292). Full payment EGP 2,493,568 (approx. EUR 42,379 / GBP 35,434), 20% off. Pay 10% down (EGP 311,696) and eight quarterly payments of EGP 350,658. Project alternatives: 20% down over three years or 30% down over four years. Maintenance 10% at handover (EGP 311,696 at list price). Confirm terms and availability before reservation.
+
+RIVERMEAD Global Egypt · Since 2007
++20 110 070 7185 · +20 100 138 5145
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3117000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5g/0eea494d4016f68f2fc3c240ae7a3c57-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5g/1f659e704e24b5961a1cb0716b199ffc-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5g/a90a6cd5c87b40e2401be355274a15d8-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>MARK GC18</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:31:29+00:00</creation>
+            <updated>2026-12-10T23:31:29+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>38</size_s_total_metric>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Ground-floor pool-view studio at Mark Resort, Hurghada</en>
+                </header>
+                <text>
+                    <en>Studio GC18 at Mark Resort in Al Kawther has 38 m² at ground level with a pool view listed for the unit. The November offer quoted EGP 2,850,000 (approx. €48,723 at the 6 December reference rate); EGP 2,422,500 with full payment, or EGP 997,500 down (35%) followed by 30 monthly payments of EGP 61,750. EGP 285,000 maintenance was quoted separately. Confirm current availability, price, payment schedule and the handover date for GC18 with Rivermead Global Egypt before reserving. This is a photo of the shared resort pool, not the exact view from the unit. +20 110 070 7185 or +20 100 138 5145.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2850000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5t/9d23017a5e4ba5b46ef835fe3e2080fc-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Florenza P411</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T23:29:16+00:00</creation>
+            <updated>2026-12-10T23:29:16+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>99</size_s_total_metric>
+                <floor>4</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Fourth-floor two-bedroom apartment at Florenza Khamsin in Arabia, Hurghada</en>
+                </header>
+                <text>
+                    <en>Unit P411 has 99.4 m² with two bedrooms on the fourth floor, facing El Salam Street. Florenza Khamsin Resort is complete. Ask us for this apartment’s exact handover date.
+
+List price EGP 7,550,532 (approx. EUR 129,400 / GBP 108,000). Pay 20% up front and the rest in 16 interest-free quarterly payments over four years. The cash price is EGP 5,662,899 after a 25% discount (approx. EUR 97,100 / GBP 81,000). Annual maintenance is EGP 15,000, plus a one-off EGP 10,000 charge for both utility meters.
+
+The portal’s whole-square-metre area field is rounded. The area stated above is the figure in the unit documents.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>7550500</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5v/e50a4fae0cbb8d444a6c838bdc547aac-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Platinum 466</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:58:17+00:00</creation>
+            <updated>2026-12-10T22:58:17+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>89</size_s_total_metric>
+                <floor>4</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Two-bedroom apartment at Platinum Resort in Magawish Extension, Hurghada</en>
+                </header>
+                <text>
+                    <en>Apartment 466 has 89 m² gross on the fourth floor and an open-plan living and dining area. Project plans include pools, a children’s area, retail and restaurants. Access to Gravity Beach depends on the membership and contract. The photos show the project.
+
+List price EGP 6,118,750 (approx. EUR 104,900 / GBP 87,500). The discounted instalment price is EGP 5,506,875, with 25% down (EGP 1,376,718.75) and ten quarterly payments of about EGP 413,016. Additional maintenance deposit EGP 440,550. The cash price is EGP 4,589,062.50 (approx. EUR 78,700 / GBP 65,600), plus EGP 367,125 maintenance. The seller estimated approximately two months to handover in the 6 December offer. Please confirm the date before reservation.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6118800</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5p/9c74749de1236f9cdb9159f9214c73c6-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5p/2ddcdd7da0fedc3dcefdafdf10b44bcf-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5p/e447f6aeedc7abf26a886765033be155-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5p/f8a77c0c581e631f791195590236f0eb-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5p/8c0160be2e9b783f8861bb8233ed3b04-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>CLAN Residents CF-105</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:56:56+00:00</creation>
+            <updated>2026-12-10T22:56:56+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>107</size_s_total_metric>
+                <bathrooms>2</bathrooms>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Two-bedroom apartment with terrace and pool view at CLAN Residents, Magawish</en>
+                </header>
+                <text>
+                    <en>Apartment CF-105 has a gross area of 107 m² on the first floor, two bedrooms, two bathrooms and a dressing room. The living room leads onto the terrace. Planned facilities include pools, two heated pools, a gym and a spa. Target handover is two years from signing.
+
+List price EGP 6,527,000 (approx. EUR 111,295 / GBP 92,893). Cash price EGP 4,895,250 after 25% discount (approx. EUR 83,471 / GBP 69,670). An individual quote dated 6 December, subject to written reconfirmation, puts the six-year instalment price at EGP 6,200,650. It requires 15% down and 15% at handover (approx. EGP 930,098 each), plus 24 quarterly payments of approx. EGP 180,852. Maintenance of EGP 652,700 is due six months before handover.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6527000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5h/13af1bfc52be01e481a74cee8691af20-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Blue Crest B-318</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:56:46+00:00</creation>
+            <updated>2026-12-10T22:56:46+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>80</size_s_total_metric>
+                <floor>3</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Two-bedroom apartment with a pool outlook at Blue Crest Residence, El Hadaba</en>
+                </header>
+                <text>
+                    <en>Apartment B-318 has 80 m² on the third floor with two separate bedrooms and a pool outlook. Plans include shared pools, a gym and landscaped gardens. Handover date on request.
+
+List price EGP 4,400,000 (approx. EUR 75,027 / GBP 62,621). The cash price is EGP 3,520,000 after 20% discount (approx. EUR 60,021 / GBP 50,097). Under the 28 November individual quotation, pay 25% down (EGP 1,100,000) followed by 20 quarterly payments of EGP 165,000. Maintenance EGP 352,000 and a separate facilities fee of EGP 88,000 are due six months before handover.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>4400000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5w/f9612dd6531fe1291698f5dfa4906144-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Ibiza Bay 204</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:55:56+00:00</creation>
+            <updated>2026-12-10T22:55:56+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>96</size_s_total_metric>
+                <floor>2</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Second-floor two-bedroom apartment with panoramic views at Ibiza Bay, Hurghada</en>
+                </header>
+                <text>
+                    <en>Unit 204 is a 96 m² two-bedroom home at Ibiza Bay, Al Ahyaa. The apartment has a panoramic outlook. Photos show the project during construction. Beach access, pools and a padel court are planned. Project documentation targets June 2028, with a one-off 10% maintenance charge. Ask for written confirmation for unit 204.
+
+List price EGP 7,190,400 (approx. EUR 122,000 / GBP 101,800). Pay EGP 719,040 down (10%), then 60 monthly payments of EGP 107,856. Paying in full saves 30%, bringing the cash price to EGP 5,033,280 (approx. EUR 85,400 / GBP 71,200).
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>7190400</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c53/d43f2a4f326b0c82b07113cfbf27975e-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c53/f7f6faf62e1b6258122c62f88a65c880-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c53/a6edd3cab71826785be96f4e76c6c838-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Ibiza Bay 404</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:55:48+00:00</creation>
+            <updated>2026-12-10T22:55:48+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>96</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>4</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Two-bedroom apartment with balcony and panoramic outlook at Ibiza Bay, Hurghada</en>
+                </header>
+                <text>
+                    <en>Unit 404 in Al Ahyaa is a 96 m² fourth-floor apartment with two separate bedrooms, an open-plan kitchen, one bathroom and a balcony. Beach access, five pools and a padel court are planned. Project photos and visuals illustrate construction and the proposed development.
+
+List price EGP 7,704,000 (approx. EUR 130,740 / GBP 109,050). The cash price is EGP 5,392,800 after 30% discount (approx. EUR 91,520 / GBP 76,340). Pay 10% down (EGP 770,400), then 60 monthly payments of EGP 115,560 or 20 quarterly payments of EGP 346,680. Maintenance is 10% extra. Planned project handover is June 2028.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>7704000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5f/77397a721d09797c65fb7add370a9f39-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Atlantis I A1315</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:39:02+00:00</creation>
+            <updated>2026-12-10T22:39:02+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>72</size_s_total_metric>
+                <floor>3</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Pool-view studio at Atlantis Resort Phase I on El Hadaba Road, Hurghada</en>
+                </header>
+                <text>
+                    <en>Unit A1315 is a 72 m², third-floor, open-plan studio with a pool outlook. Phase I plans include swimming pools, a gym and shops. The project images are illustrative. Ask for the unit finish and furnishing details.
+
+List price EGP 5,296,536 (approx. EUR 89,887 / GBP 74,973). The cash price after 20% discount is EGP 4,237,229 (approx. EUR 71,910 / GBP 59,978). Pay 20% down and the balance over four years. The project maintenance charge is 10% at handover. The Phase I target is Q3 2027. Confirm the date for this unit.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>5296500</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c59/08f77d75fbd358b5f90c1d920d1f2612-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c59/76413c75f1825fc71d4443fe08f3d082-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c59/b7401db0720e78f75470ca6dd7b67483-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c59/299da0dc72430add7a8d574bff4854da-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>ONE7 4101</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:38:38+00:00</creation>
+            <updated>2026-12-10T22:38:38+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>3</bedrooms>
+                <size_s_total_metric>148</size_s_total_metric>
+                <bathrooms>2</bathrooms>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Three-bedroom apartment with an 11 m² terrace at ONE7 Residence, Hurghada</en>
+                </header>
+                <text>
+                    <en>Unit 4101 is a first-floor three-bedroom home on Village Road with 148 m², two bathrooms and an 11 m² terrace shown on the floor plan. Heated pools, a children’s pool, a gym and a clubhouse are planned. The project visuals are illustrative.
+
+List price EGP 12,241,013 (approx. EUR 207,742 / GBP 173,272). Payment choices: 15% down over four years, 20% over five years or 25% over six years. The November individual cash offer was EGP 9,180,759 after a 25% discount (approx. EUR 155,806 / GBP 129,954). Please request a current written quotation. Maintenance is an additional 10%. Unit handover date on request.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>12241000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c55/e268a95e6ffad8bf0d152cc311379391-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c55/6a42e7bbf382ee095d1d4e33243a9971-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c55/102c68b419bacbcfa2108ea10f01525d-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c55/1d96604ca9d4b6fc57431a8ad24d577e-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Holidays Park 9107</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:38:14+00:00</creation>
+            <updated>2026-12-10T22:38:14+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>3</bedrooms>
+                <size_s_total_metric>147</size_s_total_metric>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Three-bedroom apartment overlooking the main pool at Holidays Park in Magawish</en>
+                </header>
+                <text>
+                    <en>Unit 9107 is a 147 m² first-floor apartment with three separate bedrooms and a view over the main pool. Plans for Holidays Park Resort include a lagoon-style pool, an aqua park and gardens. The project images and floor plan illustrate the development and the unit layout.
+
+The instalment price is EGP 11,466,000 (approx. EUR 194,589 / GBP 162,302). Cash price after 15% discount: EGP 9,746,100 (approx. EUR 165,401 / GBP 137,956). Pay 35% down and the balance in 24 monthly instalments, or 50% down and the balance in 36 monthly instalments. Maintenance is 10% of list price. Ask for the unit handover date and finish.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>11466000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c5c/55bc0e717e466e24a7b58101d2cf212b-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5c/0066f188f75e70b700d46c4f55671a49-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5c/354ec90d1e3326242af56362344238be-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c5c/5863e0bd2f8e7466cc64301022ad913e-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>ORO Beach 352</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:37:54+00:00</creation>
+            <updated>2026-12-10T22:37:54+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>55</size_s_total_metric>
+                <floor>3</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Rear-facing studio at ORO Beach, Al Ahyaa, Hurghada</en>
+                </header>
+                <text>
+                    <en>Unit 352 is a 55 m² third-floor studio with a rear-facing outlook. The development plans beach access and shared swimming pools. Project visuals illustrate the planned development.
+
+List price EGP 3,620,925 (approx. EUR 61,451 / GBP 51,254). The cash price after a 20% discount is EGP 2,896,740 (approx. EUR 49,160 / GBP 41,003). Choose 10% down over two years, 20% down over three years or 30% down over four years. Maintenance is 10% at handover. The project targets Q2 2027. Confirm the unit date with Rivermead.
+
+Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3620900</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c51/8db3d8ab4ce835c8d89a8d7388af60dd-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c51/2fdd24c4e6023abedb9ede36f012d02a-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c51/6071c865509867a9e5a8c678b46265e1-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c51/7057bfb70c4966f11342c8cd6279d97a-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c51/7bd7d077174266f6a3959187762838e0-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Solaria 404</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-10T22:32:53+00:00</creation>
+            <updated>2026-12-10T22:32:53+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>57</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>4</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>One-bedroom apartment at Solaria near Sheraton Street, Hurghada</en>
+                </header>
+                <text>
+                    <en>This fourth-floor apartment at Solaria, near Sheraton Street in Hurghada, offers 57 m², a separate bedroom, an open-plan living area and one bathroom. A Super Lux finish is included. The project plans two pools, a rooftop garden and lounge, and three lifts. Project images illustrate the planned development.
+
+The instalment price is EGP 3,192,000 (approximately EUR 54,170 or GBP 45,180). Pay 30% down (EGP 957,600), followed by 12 quarterly instalments of EGP 186,200 over three years. The 15% cash discount brings the price to EGP 2,713,200 (approximately EUR 46,050 or GBP 38,410). Maintenance is 8%. Planned handover is within two years. Prices and payment plans may change.
+
+Property reference: Solaria 404. Rivermead Global Egypt, Egyptian–German–English real estate company. Tel. +20 100 138 5145 or WhatsApp +20 110 070 7185</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3192000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/ccb/7ba2a93da172de2d9e51b80fb22f7937-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ccb/4db3309014e4f16788ba48c1eb3ac55b-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ccb/f1bff5006d67f9e9b7408ef5090b1e3b-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Blue Crest A-239</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-08T19:10:42+00:00</creation>
+            <updated>2026-12-08T19:10:42+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>60</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>Blue Crest, El Hadaba, Hurghada – off-plan one-bedroom apartment with city views</en>
+                </header>
+                <text>
+                    <en>Unit A-239 is a 60 m² second-floor apartment with a separate bedroom and city views. A turnkey finish is planned. Planned facilities include three pools, a children’s pool and a gym. Building A handover is planned for 2028. The project photos show construction progress, not a finished apartment.
+
+List / instalment price EGP 2,910,000 (approx. EUR 49,700 / GBP 41,400). Cash price EGP 2,328,000 (approx. EUR 39,800 / GBP 33,200), a 20% cash discount. Down payment 15% (EGP 436,500), followed by 12 quarterly instalments of EGP 206,125 over three years. EGP 232,800 maintenance and EGP 58,200 facility fee, both due six months before handover.
+
+Rivermead Global Egypt · Since 2007. Tel. +20 100 138 5145. Tel./WhatsApp +20 110 070 7185.  Prices, availability and payment plans may change. EUR and GBP figures are approximate (7 December 2026)</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2910000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/cch/b342dae89955e7a9966b6d287ccd855f-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/cch/587c55ee4f9a0d1f59b879d966dc0adc-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/cch/6766984176934bff2f713d555d069a1e-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/cch/342295ad4767276842f46cebf3cc9bb1-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/cch/65a44a927290c16998bf0a6632e72686-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>La Mora 7/301</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-08T19:09:39+00:00</creation>
+            <updated>2026-12-08T19:09:39+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>45</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>La Mora Resort, Arabia, Hurghada – off-plan studio facing the planned main pool</en>
+                </header>
+                <text>
+                    <en>Unit 7/301 is a 45 m² third-floor studio facing the planned main pool. The La Mora project in Arabia plans pools, an aqua park and a gym. Images show the project and architectural visualisations. Unit handover date on request.
+
+List / instalment price EGP 3,105,000 (approx. EUR 53,000 / GBP 44,200). Cash price EGP 2,484,000 (approx. EUR 42,400 / GBP 35,400), a 20% cash discount. Pay 30% down plus 36 monthly instalments of EGP 60,375, or 40% down plus 48 monthly instalments of approximately EGP 38,813. Maintenance is EGP 310,500 extra.
+
+Rivermead Global Egypt · Since 2007. Tel. +20 100 138 5145. Tel./WhatsApp +20 110 070 7185.  Prices, availability and payment plans may change. EUR and GBP figures are approximate (7 December 2026)</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3105000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/ccw/d079d8a329a87506f854498fbe5e07d3-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ccw/db407120ce3e5f1d6bec980593bd04d2-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ccw/ee7bc6932795ef0a8daec2c6bc8c6c2c-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ccw/96fb534e986ddbd22a0424bbc15c4b72-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ccw/86a5b13c8a38d0fa867635afbdc43a73-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-CALA-T-05-G4</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+            <sublocality_1>Sahl Hasheesh</sublocality_1>
+        </geo>
+        <date>
+            <creation>2026-12-07T23:51:00+00:00</creation>
+            <updated>2026-12-07T23:51:00+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>59</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>CALA T-05/G4 | 58.5 m² lagoon-view studio and private garden in Sahl Hasheesh</en>
+                </header>
+                <text>
+                    <en>Ground-floor off-plan studio at CALA in Sahl Hasheesh. The exact total area including the terrace is 58.5 m². The portal displays 59 m² rounded to the nearest whole square metre. It has a separate private garden of 11.55 m² and a direct view of the lagoon. The planned finishing includes air conditioning and kitchen cabinets. Project amenities planned include the lagoon, pools and beach access.
+
+The exact list price is EGP 8,209,234. The price field shows EGP 8,209,200 rounded to the nearest EGP 100. At 6 December 2026, the exact list price was approximately EUR 140,343 / GBP 117,116. Ask RIVERMEAD for the current cash discount, availability, down payment and instalment terms. The project brochure lists a one-off maintenance fee of 10%. Planned project handover is about three years after signing. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>8209200</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c1z/aaac751d5b4981a5ca283054e46b9d55-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1z/a8d88f150ae8822bd5e27c80cb3f1a75-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1z/cfc5d0f672d9c4a4f3201453fbd120c6-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1z/9466c2d6b4ae6e321232ab2d3ae228da-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1z/614473b5ee7eefcfc2c4704c455538e5-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-MARVENTO-F124</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-07T23:42:24+00:00</creation>
+            <updated>2026-12-07T23:42:24+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>36</size_s_total_metric>
+                <floor>2</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Marvento F124 | 36 m² sea- and pool-view studio in Al Ahyaa, Hurghada</en>
+                </header>
+                <text>
+                    <en>Off-plan studio on level two at Marvento in Al Ahyaa, Hurghada. The open-plan living and sleeping area has sea and pool views. A beach, swimming pools, spa and restaurants are planned.
+
+The individual offer dated 16 November 2026 lists EGP 3,420,000 on instalments (approx. EUR 58,467 / GBP 48,791 at 6 December 2026). The cash price after the 25% discount is EGP 2,565,000 (approx. EUR 43,851 / GBP 36,593). The project payment plan has a 15% down payment and instalments over five years. Maintenance is 10% at handover. Planned project handover is January 2029. Ask RIVERMEAD for current availability and a quote. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3420000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c1q/b6e683518bc5ce7172e6d67d574efac1-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1q/6e920f826b40dc903b092f369173fda3-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1q/a6db985c4a040b495b9e6b382d024302-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1q/4937009b5fd9addcc7b2d9987ecaf70a-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1q/92bd980ac4f0d24472e42d75def25219-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1q/ef3473c04b356767a092947ab03571b3-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1q/8257df12ff93fce0fd17caaeebe7c0f2-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-CLAN-CL-202</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-07T23:39:53+00:00</creation>
+            <updated>2026-12-07T23:39:53+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>73</size_s_total_metric>
+                <floor>2</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>CLAN Residents CL-202 | 73 m² one-bedroom apartment with a terrace in Magawish</en>
+                </header>
+                <text>
+                    <en>Off-plan one-bedroom apartment on the second floor of CLAN Residents in Magawish, Hurghada. The 73 m² gross layout includes a 4.50 m × 1.50 m terrace off the living room. A fully finished interior is planned, with pools, a fitness area, spa and 24-hour security planned for the project.
+
+List price EGP 4,015,000 (approx. EUR 68,639 / GBP 57,280, 6 December 2026). The 5% instalment-plan discount brings the price to EGP 3,814,250. The plan provides for 15% down (about EGP 572,138), 24 quarterly payments of about EGP 111,249 over six years, and 15% at handover (about EGP 572,138). The maintenance fee is EGP 401,500 in addition. Ask RIVERMEAD for the current cash discount and availability.
+
+Planned handover is about two years from signing. The project target is 2028. Prices and payment plans may change</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>4015000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c1k/b410445da4fffe0d1df82ed425c4969a-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1k/a72dc77b03c054c8eb025218e147c338-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1k/cc440552e127c214ddfa88ff3e32d12f-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1k/2bb8422468549e6259ab400f1a6e23b7-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>Solaria B02</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-05T21:35:51+00:00</creation>
+            <updated>2026-12-05T21:35:51+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>50</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>basement</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <exterior>
+                <land>
+                    <garden/>
+                </land>
+            </exterior>
+            <annex>
+                <header>
+                    <en>Off-plan garden studio at Solaria near Sheraton Street, Hurghada</en>
+                </header>
+                <text>
+                    <en>Unit B02 is a 50 m² basement-level studio with a private garden at Solaria, one street back from Sheraton Street in central Hurghada. The studio has one bathroom and an open-plan living and sleeping area. The development plans two swimming pools, a roof garden and a rooftop lounge. The gallery shows architectural renderings of the planned building and common areas, a location map and the layout of unit B02.
+
+The developer’s price list of 2 December 2026 gives a regular price of EGP 2,750,000 (EUR 47,009, approximately GBP 39,000). The full-payment price is EGP 2,337,500 (EUR 39,957, approximately GBP 33,200). On the instalment plan, pay 30% (EGP 825,000) down, then 12 quarterly instalments of approximately EGP 160,417 over three years. A separate maintenance charge of EGP 220,000 applies.
+
+The brochure gives a two-year project timescale. Contact Rivermead for the written handover date for B02 and current availability. The euro amounts are from the developer’s list. Sterling estimates use Central Bank of Egypt buying rates from 1 December 2026. Rivermead Global Egypt, established 2007</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2750000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c19/18c9b516c2ab40a5f544527a3c595024-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c19/13a69878f5faf6ec8a434ae05532bc25-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c19/897aa2adb3c3719feedd197d9fdc5df0-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c19/8e80b5e8f628a5531f3b700eca7f1a3b-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c19/4a49b29b9d07249f975cb05f537e18d0-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c19/0aabc9aca099626a62ef0c06e42fe636-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>ORO 128</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-05T21:32:50+00:00</creation>
+            <updated>2026-12-05T21:32:50+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>65</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Off-plan studio with pool and sea views at ORO Beach, Hurghada</en>
+                </header>
+                <text>
+                    <en>Under construction. Unit 128 is a 65 m² first-floor studio at ORO Beach on Al Ahyaa Road, opposite Mubarak 7 Villas in Hurghada. Its open-plan living and sleeping area faces the pool and the sea. The unit plan shows one bathroom. Shared swimming pools, a gym and a spa are planned for the beachfront development.
+
+The regular asking price is EGP 5,190,900 (approximately EUR 88,500 or GBP 73,800). The full-payment price is EGP 4,152,720 (approximately EUR 70,800 or GBP 59,000). The development offers instalment plans with 10% down and the balance over two years, 20% down with the balance over three years, or 30% down with the balance over four years. The project maintenance charge is 10%, payable at handover. Contact Rivermead for the unit-specific payment schedule and written handover date.
+
+The inventory is dated 24 November 2026. Exchange estimates use Nafeza reference rates from 3 December 2026. Availability, prices and terms are subject to confirmation. Rivermead Global Egypt, established 2007</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>5190900</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/c1c/60423b8962f87f525811013c2ca4ea48-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1c/efaf047ab9a973330080346c14185843-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1c/29d6b4d7fa5cadc425d7e72ddeee381f-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1c/c0788a0cb37f63de94997d38836215b2-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1c/4f7d44ed47c6fe1cf3aec48f7ab7c6ba-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/c1c/a781f40bbe81681ca8cf9449b9a97006-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>ORO 114</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-05T21:30:18+00:00</creation>
+            <updated>2026-12-05T21:30:18+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>80</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>1</floor>
+            </interior>
+            <constr>
+                <state>unfinished</state>
+            </constr>
+            <annex>
+                <header>
+                    <en>Off-plan one-bedroom apartment with pool and sea views at ORO Beach, Hurghada</en>
+                </header>
+                <text>
+                    <en>Under construction. Unit 114 is an 80 m² first-floor apartment at ORO Beach on Al Ahyaa Road, opposite Mubarak 7 Villas in Hurghada. The unit plan shows one separate bedroom and one bathroom. The apartment faces the pool and the sea. Shared swimming pools, a gym and a spa are planned for the beachfront development.
+
+The regular asking price is EGP 6,388,800 (approximately EUR 109,300 or GBP 91,100). The full-payment price is EGP 5,111,040 (approximately EUR 87,400 or GBP 72,900). The development offers instalment plans with 10% down and the balance over two years, 20% down with the balance over three years, or 30% down with the balance over four years. Contact Rivermead for the unit-specific schedule, maintenance charge and written handover date.
+
+The inventory is dated 24 November 2026. Exchange estimates use Banque Misr rates from 2 December 2026. Availability, prices and terms are subject to confirmation. Rivermead Global Egypt, established 2007</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6388800</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/bb/6d2d8f90d541c88e41800ee4e8690030-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/bb/fef013220700ac909fc728a8d16a634f-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/bb/d7c2b21b311f75a58f95ad17cc5196c8-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/bb/3daf9105ffb71818ec69870cd8d71fc8-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/bb/d3509116389bdc37643a327e839181d5-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/bb/ba72605b4b9edf446850d0e8b781df46-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-LAVANDA-B6-101</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T19:12:37+00:00</creation>
+            <updated>2026-12-01T19:12:37+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>71</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>Lavanda B6-101 | 71 m² pool-view 1-bedroom apartment in Al Ahyaa</en>
+                </header>
+                <text>
+                    <en>Ready for handover in phase 1 of Lavanda Beach Resort in Al Ahyaa, Hurghada, with direct access to a sandy beach. Apartment 101 is on the first floor of building 6. Its 71 m² include a living room, one separate bedroom, a kitchen and a bathroom. The apartment overlooks the pool and is sold unfurnished. The project photos show shared areas, and the floor plan shows the layout.
+
+Cash price after a 15% discount: EGP 3,741,700 (approx. EUR 62,227 / GBP 52,100). Instalment price: EGP 4,402,000 (approx. EUR 73,208 / GBP 61,300). Pay 40% down (EGP 1,760,800) followed by 24 monthly payments of EGP 110,050, or 50% down (EGP 2,201,000) followed by 30 monthly payments of approximately EGP 73,367. A separate maintenance fee of EGP 440,200 applies. Exchange-rate reference: Banque Misr, 26 November 2026. Prices and payment plans may change.
+
+Rivermead Global Egypt · Since 2007 | +20 110 070 7185 | +20 100 138 5145</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3741700</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/xz/07da84ad1937d9bdb5807061cd736360-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xz/0becdda23dc24666bc488bb058542977-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xz/1b9ac26fd0fec20d887c948b4203ed8a-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xz/12c0037aa372af15181d70e8f39ec65d-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-SEABREEZE-C101</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T19:12:08+00:00</creation>
+            <updated>2026-12-01T19:12:08+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>82</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>Sea Breeze C101 | 82 m² off-plan 1-bedroom apartment, Old Sheraton Road</en>
+                </header>
+                <text>
+                    <en>Sea Breeze C101 is a first-floor, one-bedroom apartment on Old Sheraton Road between the Marriott and Dream Beach in Hurghada. The 82 m² layout includes one bathroom and two outdoor areas shown on the plan. The apartment has sea views. Fully finished handover is scheduled for Q3 2028. Planned facilities include pools, a private beach and fitness facilities. All five images are project renderings.
+
+Cash price with a 20% discount: EGP 7,872,000 (approx. EUR 130,916 or GBP 109,546). Instalment price: EGP 9,840,000 (approx. EUR 163,645 or GBP 136,933). The 20% down payment is EGP 1,968,000, with the balance payable over five years. Maintenance is extra. The exact maintenance fee and instalment schedule are to be confirmed in writing before reservation.
+
+Prices are contracted in EGP. Indicative currency conversions are dated 26 November 2026. Prices and payment plans may change.
+
+Rivermead Global Egypt · Since 2007 | +20 110 070 7185 | +20 100 138 5145</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>7872000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/xq/5e1390b83ce8b30a0c2d4c7864abf906-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xq/8fa1ff7ea1e0863201561a74ee7ed5ce-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xq/4b0fdaba278a6e2ece8e68e9a80aa386-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xq/b3d0594c9a072234452c35e9932900b0-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xq/ff68e3903d21f152ce9864baff023001-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-TALIA-205</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T19:11:43+00:00</creation>
+            <updated>2026-12-01T19:11:43+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>35</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>Talia 205 | 35 m² off-plan studio in North Hadaba, Hurghada</en>
+                </header>
+                <text>
+                    <en>Location: Schools Street, North Hadaba, Hurghada.
+
+A 35 m² open-plan studio on the second floor at Talia El Hadaba in central Hurghada. This off-plan home is scheduled for fully finished handover in July 2027.
+
+The cash price of EGP 1,041,250 includes the 15% full-payment discount (approximately €17,370 or £14,500 as of 27 November 2026). The instalment price is EGP 1,225,000. Pay 40% down (EGP 490,000) and the balance in eight quarterly payments of EGP 91,875 over two years. The separate 5% maintenance fee is EGP 61,250. Prices and payment plans may change. The contract price is in Egyptian pounds.
+
+Planned shared facilities include a rooftop swimming pool and lounge, entrance lobby, lift, digital access, intercom, security cameras and Wi-Fi-ready infrastructure. Optional housekeeping and rental management are available. The construction photographs date from August 2026. The building illustration shows the planned design.
+
+Rivermead Global Egypt · Since 2007 | +20 110 070 7185 | +20 100 138 5145</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>1041250</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/xk/c5e7175d796a67beeff40a07056eae15-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xk/1b009def7b2523c74808ce05d97a7ac5-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xk/339814cdc4debe5bf18479f56ec21124-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xk/9b9ac0c286495e039263bb1292bc5f75-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xk/8d3934d3d2058a38745b4b6c48f62b5c-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xk/310d917dfe4085d3fbe894599c39b6c9-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xk/51f7436fc60abbcf70befa4c3ee016e7-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-TALIA-207A</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T19:11:40+00:00</creation>
+            <updated>2026-12-01T19:11:40+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>38</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>Talia 207A | 38 m² off-plan studio in North Hadaba, Hurghada</en>
+                </header>
+                <text>
+                    <en>Location: Schools Street, North Hadaba, Hurghada.
+
+A 38 m² open-plan studio on the second floor at Talia El Hadaba in central Hurghada. This off-plan home is scheduled for fully finished handover in July 2027.
+
+The cash price of EGP 1,130,500 includes the 15% full-payment discount (approximately €18,850 or £15,740 as of 27 November 2026). The instalment price is EGP 1,330,000. Pay 40% down (EGP 532,000) and the balance in eight quarterly payments of EGP 99,750 over two years. The separate 5% maintenance fee is EGP 66,500. Prices and payment plans may change. The contract price is in Egyptian pounds.
+
+Planned shared facilities include a rooftop swimming pool and lounge, entrance lobby, lift, digital access, intercom, security cameras and Wi-Fi-ready infrastructure. Optional housekeeping and rental management are available. The construction photographs date from August 2026. The building illustration shows the planned design.
+
+Rivermead Global Egypt · Since 2007 | +20 110 070 7185 | +20 100 138 5145</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>1130500</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/xg/577e72b6e10816f991a50fa391c19011-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xg/be01b759a48bb415e450b7a9f78ca2e1-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xg/9197036097a2ceb34a3714df0774c23b-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xg/4b73eedaa9d821725a40a843bf8c4241-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xg/81665f3124480e8eefa63ec952a7f43b-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xg/064e4f447905d3f94de3fba7cddf295f-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-ATLANTIS-A1427</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T19:11:09+00:00</creation>
+            <updated>2026-12-01T19:11:09+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>49</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>Atlantis A1427 | 49 m² off-plan pool-view studio, El Hadaba Road</en>
+                </header>
+                <text>
+                    <en>Studio A1427 (A1-427), fourth floor, building A1, phase 1, on El Hadaba Road near the Mamsha promenade in Hurghada. The 49 m² studio has an open living and sleeping area, one bathroom and a planned pool view. Expected delivery with finished interiors: Q3 2027. Planned amenities include pools, fitness facilities, restaurants and shops.
+
+Cash price after 20% discount: EGP 2,962,070 (approx. EUR 49,261 or GBP 41,220). Instalment price: EGP 3,702,587 (approx. EUR 61,576 or GBP 51,525). Down payment: EGP 740,517, followed by 16 quarterly instalments over four years, starting three months after signing. The first 15 instalments are EGP 185,129 each and the final instalment is EGP 185,135. A separate one-time maintenance fee of EGP 370,259 is due at handover.
+
+Offer and indicative conversions dated 26 November 2026; offer valid until 10 December 2026, subject to availability. The site photograph dates from 31 July 2025; project renderings illustrate the planned development. Floor plan: A1-427. Prices and payment plans may change.
+
+Rivermead Global Egypt · Since 2007 | +20 110 070 7185 | +20 100 138 5145</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2962070</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/xx/58145da0390aa95eaba740081402a1ff-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xx/7c5e7822a0051d134bd1adda2b745fb4-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xx/a84be6c53264f1e4cda6e01446ab6eb4-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xx/0b1b554d6df93bdfc00ccf508d131a83-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xx/93968bd7a5a4a3a2d5113dab6276a089-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xx/d137d7cdad569c08b606783fa97ea481-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-AQUA-INFINITY-D311</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T09:41:50+00:00</creation>
+            <updated>2026-12-01T09:41:50+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>34</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+            </interior>
+            <annex>
+                <header>
+                    <en>Aqua Infinity D311 | 34 m² resale studio with balcony</en>
+                </header>
+                <text>
+                    <en>The seller is asking EUR 30,000, slightly negotiable. This unfurnished 34 m² resale studio has a balcony in Aqua Infinity, Al Ahyaa, Hurghada. The photos show the actual studio and the shared swimming pool. Furniture depicted on the unit floor plan is illustrative.
+
+According to the sale offer, the purchase instalments, maintenance due and water and electricity meters have been paid. Residents can use the shared pools, pool bar and gym. A supermarket is opposite and a public beach is nearby. The EGP 1,815,000 displayed in the price field is an approximate conversion from the November offer. The agreed asking currency is EUR.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>1815000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/xr/9db5d14d84cf11413d9e954f96f3f060-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xr/7dd3326b73ba4e62fafa0054aac32dbc-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xr/4aa9822d825ce15a109d76c6f158f47e-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xr/573319b74ddf1ed49d773bc2fbc43c14-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xr/9febb950fe2e9deb9dd0a5ee4c6770d5-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xr/51795e002bced9c3089751ccf5250be6-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xr/ee30d730f62bcda898be34e22fe96ea0-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-SEALINE-S120</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Safaga</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T09:40:28+00:00</creation>
+            <updated>2026-12-01T09:40:28+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>50</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>2</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Sea Line S120 | 50 m² 1-bedroom apartment, Abu Soma</en>
+                </header>
+                <text>
+                    <en>Sea Line S120 is a 50 m² 1-bedroom apartment in Abu Soma, near Safaga. Plot 27 A is on the mainland coast between Mövenpick Soma Bay and Amwaj Beach Resort. The terrace looks over the planned pool courtyard. A sea view is listed. Handover is expected in 2027. Planned facilities include three pools, a gym and a spa.
+
+The full-payment price is EGP 3,309,913 (approximately EUR 55,200). The instalment price is EGP 4,413,217. The full-payment price includes a 25% discount. The five-year instalment plan starts with 5% down and a further 5% after six months. The separate maintenance deposit is estimated at 10% of the list price. Furnishing and other purchase costs are extra. Prices and payment plans may change.
+
+The portal price field shows the full-payment amount rounded to the nearest EGP 100</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3309900</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/x4/017800bd031a4f60173cff95d4573885-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x4/ecba36d3e8d6383ad14b8677044d055c-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x4/c4b68595457060668f1dde4966cb024c-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x4/eaefa2e78946579fc6c287b8f849c12a-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-LAVANDA-B4-108</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T09:39:23+00:00</creation>
+            <updated>2026-12-01T09:39:23+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>61</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>1</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Lavanda B4-108 | 61 m² 1-bedroom apartment, Al Ahyaa</en>
+                </header>
+                <text>
+                    <en>Lavanda B4-108 is a 61 m² 1-bedroom apartment in Al Ahyaa, Hurghada. This first-floor, sea-view apartment is ready and unfurnished in phase one. It has a living area with kitchen and one bathroom. The resort has a private beach, several pools and an aqua park. The photos show communal areas.
+
+The full-payment price is EGP 3,182,553 (approximately EUR 52,989). The instalment price is EGP 3,744,180. Choose 40% down and 24 monthly instalments or 50% down and 30 monthly instalments. A separate maintenance fee of EGP 374,418 applies. Prices and payment plans may change.
+
+The portal price field shows the full-payment amount rounded to the nearest EGP 100</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3182600</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/xh/ac7b12418e830d22a0e60d4611177286-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xh/322b3018c1d8f8f4ab2d54b50177f125-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xh/7e0005d763dbcfe35406cb29bed72d3e-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xh/e14ca1437833b2eb786285d24ab2b1c5-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xh/b1a3e39bad2a6800a98791374a3be1ef-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xh/0823e627bfe55819ea3b513072e83985-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-MARVENTO-F347</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T09:38:01+00:00</creation>
+            <updated>2026-12-01T09:38:01+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>101</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+            </interior>
+            <annex>
+                <header>
+                    <en>Marvento F347 | 101 m² 2-bedroom apartment, Al Ahyaa</en>
+                </header>
+                <text>
+                    <en>Marvento F347 is a 101 m² 2-bedroom apartment in Al Ahyaa, Hurghada. Two separate bedrooms and a living/dining area with panoramic sea views. The development is under construction. Plans include a private sandy beach, several pools and a gym. Handover is expected in 2029 with an Ultra Super Lux finish.
+
+The full-payment price is EGP 9,090,000 (approximately EUR 151,172). The instalment price is EGP 12,120,000, and the pre-discount list price was EGP 13,332,000. Pay EGP 1,212,000 down and 16 quarterly instalments of EGP 681,750. The separate maintenance fee is EGP 1,333,200. Prices and payment plans may change.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>9090000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/xw/690f6869e89fb5ca0eaefd17dba3c1c5-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xw/12dd17eaf2710e7ae66bad749582e0df-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xw/c81b62ca82796df59d5258bc6f00c512-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xw/1ec87d81984d0928e251d87ccabda6b4-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xw/ff9f6e6feee52a4e80c6ab765c8c37b9-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-CLAN-CD-116</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T09:37:46+00:00</creation>
+            <updated>2026-12-01T09:37:46+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>58</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>1</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>CLAN CD-116 | 58 m² studio, Magawish</en>
+                </header>
+                <text>
+                    <en>CLAN CD-116 is a 58 m² studio in Magawish, Hurghada. First floor in Building D, facing the pool courtyard. Plans include four pools (two heated), two hot tubs, a gym, spa, children’s play area, restaurants and shops. Handover is expected in about two years under the November 2026 offer.
+
+The full-payment price is EGP 2,262,000 (approximately EUR 37,900). The instalment price is EGP 3,016,000. Options are 10% down over four years or 15% down over six years. The separate maintenance fee is EGP 301,600, due six months before handover. Prices and payment plans may change.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2262000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/x3/cc74a4e0ce71f54de6fbd8e05f058610-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x3/1b330148a54c602a1825c2a4ed422819-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x3/c95e320ef4a3035c6355bcb6da5f3916-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x3/17141c3e6d7298b89576553e5b42076e-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x3/29da3917473f1803f6d0723fd363b9cb-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-ICONIC-B427</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T09:37:22+00:00</creation>
+            <updated>2026-12-01T09:37:22+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>3</bedrooms>
+                <size_s_total_metric>120</size_s_total_metric>
+                <bathrooms>2</bathrooms>
+            </interior>
+            <annex>
+                <header>
+                    <en>ICONIC B427 | 120 m² 3-bedroom apartment, El Hadaba</en>
+                </header>
+                <text>
+                    <en>ICONIC B427 is a 120 m² 3-bedroom apartment in El Hadaba, Hurghada. Three bedrooms, two bathrooms and two balconies, one off the living room and one off a bedroom. The apartment overlooks the pool courtyard. Handover is scheduled for December 2026. Two pools, a gym, spa, cafés and a supermarket are planned.
+
+The full-payment price is EGP 6,630,000 (approximately EUR 111,000). The instalment price is EGP 7,800,000. Pay 20% down (EGP 1,560,000) and eight quarterly payments of EGP 780,000. The separate maintenance fee is EGP 780,000. Prices and payment plans may change.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>6630000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/xf/3c702d78fa0ebf0a68b03ccab0ef11df-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xf/ad98dbe472ec8f8b12e21e6c4ee54483-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xf/88fbe5b64b1c965ff94beade6112168a-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xf/f7abb350f861f2e58a3c5996a20002ad-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-BLUECREST-B203</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T09:37:08+00:00</creation>
+            <updated>2026-12-01T09:37:08+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>56</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>2</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Blue Crest B-203 | 56 m² 1-bedroom apartment, El Hadaba</en>
+                </header>
+                <text>
+                    <en>Blue Crest B-203 is a 56 m² 1-bedroom apartment in El Hadaba, Hurghada. Second floor in Building B near Sheraton Road, with a city view. Plans include pools, a children’s pool, gym and spa. Fully finished, unfurnished handover is expected in about two years under the November 2026 offer.
+
+The full-payment price is EGP 2,172,800 (approximately EUR 36,177). The instalment price is EGP 2,716,000. Pay 20% down and 16 quarterly payments of EGP 135,800. A maintenance fee of EGP 217,280 and connection fee of EGP 54,320 are due six months before handover. Prices and payment plans may change.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2172800</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/x9/45211fca35d6ca6267d83970b9795e2f-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x9/0e4be824350577c0cbb7505412945360-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x9/f863d0d1dc67421772fcded89ba10a25-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x9/1ca2b08daee5b9f65bab750e65672f09-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-BISCAY-T165</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Safaga</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T09:37:01+00:00</creation>
+            <updated>2026-12-01T09:37:01+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>77</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+            </interior>
+            <annex>
+                <header>
+                    <en>Biscay T165 | 77 m² 1-bedroom apartment, Soma Bay</en>
+                </header>
+                <text>
+                    <en>Biscay T165 is a 77 m² 1-bedroom apartment in Soma Bay, Abu Soma. The sandy beach is approximately 450 m from the development. A large pool, two children’s pools, a play area, gym, spa, restaurants and shops are planned. The apartment overlooks the main pool and has a side sea view. Handover is scheduled six months after signing the purchase contract.
+
+The full-payment price is EGP 5,058,900 (approximately EUR 84,600). The instalment price is EGP 5,621,000. Choose 10% down over two years, 15% over three, 25% over four, 30% over five or 50% over six. The full-payment price includes a 10% discount. The separate maintenance deposit of EGP 562,100 is due on handover. Prices and payment plans may change.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>5058900</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/x5/34b904bbb7ce6f2d58817e1400c3409a-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x5/1eec30778c71f4d1e4cb5dd794d32e1c-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x5/17c307b5bd5d3ba967225d2b102d09b0-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x5/d0ec439ff146945c45b9745bfd5243d8-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x5/89feca12d8deb0da9914dfaf2e9edd42-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x5/7a36cb3e13ae552c6de0184821e3645f-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-BISCAY-T301</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Safaga</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T09:36:53+00:00</creation>
+            <updated>2026-12-01T09:36:53+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>101</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+            </interior>
+            <annex>
+                <header>
+                    <en>Biscay T301 | 101 m² 2-bedroom apartment, Soma Bay</en>
+                </header>
+                <text>
+                    <en>Biscay T301 is a 101 m² 2-bedroom apartment in Soma Bay, Abu Soma. The sandy beach is approximately 450 m from the development. A large pool, two children’s pools, a play area, gym, spa, restaurants and shops are planned. Direct sea views. Handover is scheduled six months after signing the purchase contract.
+
+The full-payment price is EGP 7,335,000 (approximately EUR 122,600). The instalment price is EGP 8,150,000. Choose 10% down over two years, 15% over three, 25% over four, 30% over five or 50% over six. The full-payment price includes a 10% discount. The separate maintenance deposit of EGP 815,000 is due on handover. Prices and payment plans may change.</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>7335000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/xc/d03962b2f6c82749cdcaff5e20dfd3dd-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xc/8b9b66d597321bfcd75ce1b0147ea26c-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xc/aa2c51fd04207eaac21d4b2f831ac8e8-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xc/b254d402674fc17ab047dc541aa746f4-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xc/5591ccc4771bff850e8d5370f397b0a3-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/xc/7b3ceeff62f2a65acba3e5ba4bb34fa9-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-TALIA-104</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-12-01T09:36:45+00:00</creation>
+            <updated>2026-12-01T09:36:45+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>2</bedrooms>
+                <size_s_total_metric>80</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+                <floor>1</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>Talia 104 | 80 m² 2-bedroom apartment, North Hadaba</en>
+                </header>
+                <text>
+                    <en>Talia 104 is a 80 m² 2-bedroom apartment in North Hadaba, Hurghada. First-floor corner apartment on Schools Street. It looks onto two streets. A rooftop pool with lounge, a lift and electronic building access are planned. Fully finished handover is scheduled for July 2027.
+
+The full-payment price is EGP 2,448,000 (approximately EUR 40,759). The instalment price is EGP 2,880,000. Pay 40% down (EGP 1,152,000) and 24 interest-free monthly payments of EGP 72,000. The separate maintenance fee is EGP 144,000. Prices and payment plans may change.
+
+Schools Street, North Hadaba, near the former German Consulate</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2448000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/x1/ce65648c7f9969eeb0e29bccc272df6b-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x1/e6c54d2824dfe340b513df26a5f711c3-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x1/a50352c75c2d52939d97a8fb564a356c-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/x1/11beb0981156d1e815f0833497f0a4da-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-AMARINA-D202</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-11-16T22:51:15+00:00</creation>
+            <updated>2026-11-16T22:51:15+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>45</size_s_total_metric>
+                <floor>1</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>AMARINA SOUL D202 | 45 m² Studio, Magawish, Hurghada</en>
+                </header>
+                <text>
+                    <en>Studio D202 at Amarina Soul in Magawish, Hurghada. 45 m², first floor, pool view according to the unit offer.
+
+Purchase price: EGP 2,508,750. Maintenance: an additional EGP 250,875. Total including the stated maintenance: EGP 2,759,625. Request the current unit-specific payment schedule and complete written cost breakdown.
+
+Off-plan. Project delivery target: 2029, subject to the unit contract. Details follow the Rivermead unit offer reviewed on 16 November 2026. Images are project visualisations and do not show the completed apartment or guarantee its exact view.
+
+Rivermead Global Egypt - Egyptian-German-English real estate company in Hurghada since 2007.
+Phone / WhatsApp: +20 110 070 7185
+
+Prices and payment plans may change. Confirm current availability and final written unit terms before reservation</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>2508750</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/td/e2b7b9b8736eb6495c609b415a9229f8-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/c2c3cd38deeb901d2eff633ee8b1511b-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/3f669291f4fc419887ec7aee672efb05-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/d5489cc87184744110fc845d4571daf0-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/8747e1a56979eb194c377842b77d7a7d-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/8db5db0b604f32bf6f5ac47459b3dadf-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/b2389776f15ef847298c89cd294378ca-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/7c5fc8830020d672909aa94400a02f6d-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/256531a92907b2b884af821356badaf2-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/d8fa04d6790f4342c6b81290ac16dba3-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/f5418c80e2568ae1a7a2469bc6766e97-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/79523c5f150c20050c901c752367e5e0-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/568d19165a1b1dd5c05d9c7cb07a0407-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/a8ea9a22aa3b24fc23508576259796db-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/td/aa025803382823b4602bb3d98ec6c0b5-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-LUNAR-B613</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-11-16T22:36:21+00:00</creation>
+            <updated>2026-11-16T22:36:21+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>54</size_s_total_metric>
+                <floor>6</floor>
+            </interior>
+            <annex>
+                <header>
+                    <en>LUNAR B613 | 54 m² Studio, Old Sheraton Road, Hurghada</en>
+                </header>
+                <text>
+                    <en>Studio B613 at Lunar, Old Sheraton Road, Hurghada. 54 m², sixth floor, El Hadaba view according to the unit inventory.
+
+List price: EGP 3,451,208. Listed cash price: EGP 2,760,966 after a 20% discount. Payment options: 30% down payment with instalments over four years or 20% down payment with instalments over two years. Maintenance: 10% additional; request written confirmation of the calculation basis and complete payment schedule.
+
+Project handover target: September 2027, subject to the unit contract. Details follow the inventory reviewed on 16 November 2026.
+
+Images are project visualisations and do not show the completed apartment or guarantee its exact view.
+
+Rivermead Global Egypt - Egyptian-German-English real estate company in Hurghada since 2007.
+Phone / WhatsApp: +20 110 070 7185
+
+Prices and payment plans may change. Confirm current availability and final written unit terms before reservation</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3451208</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/th/a20d1fd97416240be6cb0a976454d130-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/th/deda154e545f54a32df311e5b7584237-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/th/9327dd6444ce23b83e92b1fce9d677a0-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/th/9eb32342489819cd5c23ca4c61dbfcb3-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/th/c11141d45bf014e1ed10682f12be79dd-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/th/991a6e0ce0ef69943d2fd151473ee581-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/th/8efde8d108d690ab3998846aa96396af-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/th/0a25e2be0d5d4ddd8f43af62b8fb3ca2-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/th/92446def71408c146c634cc8eb010db7-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/th/b21ab319b451b7b675ce1d3dad02415c-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-SOAVE-C409</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2026-11-16T22:29:16+00:00</creation>
+            <updated>2026-11-16T22:29:16+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>53</size_s_total_metric>
+            </interior>
+            <annex>
+                <header>
+                    <en>SOAVE C409 | 53 m² Pool View Studio, Mamsha, Hurghada</en>
+                </header>
+                <text>
+                    <en>Studio C409 at Soave Residence in Mamsha, Hurghada. This 53 m² studio is listed with pool view.
+
+List price: EGP 3,021,000. Listed full-cash price: EGP 2,567,850 after a 15% discount. Maintenance is an additional EGP 302,100. Request the current written payment schedule and contractual handover date for C409.
+
+Images are project visualisations and do not show the actual completed apartment or guarantee its exact view.
+
+Rivermead Global Egypt - Egyptian-German-English real estate company in Hurghada since 2007.
+Phone / WhatsApp: +20 110 070 7185
+
+Prices and payment plans may change. Confirm current availability and final written unit terms before reservation</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>3021000</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/tw/c3aa97503b00a5371fe1245336b85e83-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/tw/6b0c1058962a36db817855923a79060a-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/tw/4ff29697e7fc20c520847ee33e6d60db-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/tw/4ee923406b40bc7399c07c45d9e1b33c-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/tw/429dad72bf3da0fa74244829e1d9475d-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/tw/b10b95ec1c2b689123dbbe8c1b05d157-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/tw/5502b738b85f0873b7fb9679258cb631-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/tw/0f17721aebff443e589ad6b9dc0d7050-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/tw/3f6d28743c15c3dd82fec05a154e5718-xxl.jpg</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-IBIZA-409</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+        </geo>
+        <date>
+            <creation>2025-11-08T11:08:07+00:00</creation>
+            <updated>2026-11-16T21:48:37+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>1</bedrooms>
+                <size_s_total_metric>70</size_s_total_metric>
+                <cond>excellent</cond>
+                <repair_rqd>final</repair_rqd>
+            </interior>
+            <constr>
+                <state>development</state>
+                <new>yes</new>
+            </constr>
+            <exterior>
+                <cond>excellent</cond>
+                <entr_cond>bad</entr_cond>
+            </exterior>
+            <facilities>
+                <furniture_availability>no</furniture_availability>
+            </facilities>
+            <annex>
+                <header>
+                    <en>IBIZA BAY 409 - 1 Bedroom, 70 m², Al Ahyaa, Hurghada</en>
+                </header>
+                <text>
+                    <en>Apartment 409 at Ibiza Bay in Al Ahyaa, Hurghada. This off-plan unit offers 70 m² and one bedroom and is listed with full sea view.
+
+List price: EGP 4,868,500. Listed full-cash price after a 25% discount: EGP 3,651,375. The documented instalment option is 15% down payment followed by 16 quarterly instalments over four years. Maintenance: an additional EGP 486,850. Request the complete written cost breakdown and confirmation of the handover date for unit 409.
+
+Planned project facilities include private beach access, five swimming pools including two sky pools, a padel court, children’s area, reception and 24/7 security.
+
+The inventory file dated 5 November 2026, with an inventory date of 20 October 2026 in its header, lists unit 409 as available. Current availability must be reconfirmed. Images are project visualisations and do not show the actual apartment, its exact view or the current construction stage.
+
+Rivermead Global Egypt - Egyptian-German-English real estate company in Hurghada since 2007.
+Phone / WhatsApp: +20 110 070 7185
+
+Prices and payment plans may change. Availability, discounts, fees and handover are subject to written confirmation before reservation</en>
+                </text>
+            </annex>
+        </desc>
+        <deal>
+            <currency>EGP</currency>
+            <price>
+                <sale>
+                    <sum_total>4868500</sum_total>
+                </sale>
+            </price>
+        </deal>
+        <media>
+            <image>https://eg.agentiz.com/i/EG/ms/0db6ef7ae64b1033e16391e8b8b74ec3-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/43baeb9363c39a4dc174d7fd50916321-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/5837372dab6b1c3aadfea6d543b83fcf-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/6c4ebe5dae1365c36fd79dc690a749c3-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/881609e5e03ed624c43bdc1c1d7e6c7d-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/748ad70104ccb940bca81b2d7edb9826-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/e54311ed8abddc77765fdd6d4af85066-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/d17d92550e5f1f19467ed13011e7dc5b-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/6428ce2c58b9ceb39b07bcf1db2fb791-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/9ab5c2cfd8e2ef95187aa57f3eb69794-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/ec245a302d030ac0c31916d7e84fa866-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/62a4511ca5f9cca662f03d949bd7a160-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/2b4d1a3a98db1f7ffff3d73ec8f5a49f-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/8e0c7aba4aab29667fc543eb2255854e-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/6677896e9062170f5851820887146b97-xxl.jpg</image>
+            <image>https://eg.agentiz.com/i/EG/ms/db8caf2b2feb1cdd652ab6426b71128a-xxl.jpg</image>
+        </media>
+    </ad>
 </root>
