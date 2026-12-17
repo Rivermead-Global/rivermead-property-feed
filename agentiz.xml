@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <root>
-    <date-generated>2026-12-17T11:21:14+00:00</date-generated>
+    <date-generated>2026-12-17T11:29:00+00:00</date-generated>
     <contacts>
         <name_company>Rivermead Global Egypt</name_company>
         <name_first>Anni</name_first>
@@ -4325,5 +4325,29 @@ Rivermead Global Egypt. WhatsApp +20 110 070 7185. Phone +20 100 138 5145. Price
             <image>https://rivermeadglobalegypt.com/storage/186/conversions/WhatsApp-Bild-2025-02-06-um-09.21.18_d109ef61-w1200.webp</image>
             <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/Biscay-G47-3-EN.jpg</image>
         </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-IL-BAYOU-C-103</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+            <sublocality_1>Sahl Hasheesh</sublocality_1>
+        </geo>
+        <date><creation>2026-12-17T11:29:00+00:00</creation><updated>2026-12-17T11:29:00+00:00</updated></date>
+        <desc>
+            <interior><bedrooms>2</bedrooms><size_s_total_metric>116</size_s_total_metric><floor>1</floor><bathrooms>2</bathrooms></interior>
+            <annex>
+                <header><en>il Bayou C-103 | 2-bedroom chalet in Sahl Hasheesh</en><ar>إيل بايو C-103 | شاليه بغرفتي نوم في سهل حشيش</ar></header>
+                <text><en>Chalet C-103 at il Bayou in Sahl Hasheesh has two bedrooms on the first floor. Enjoy the early morning sunrise from the main bedroom, a view of the clubhouse, and a partial sea view. The proposal shows 116 m² of built-up area plus 17 m² of terraces.
+
+Purchase price: EGP 13,745,000 (approximately €236,900 or £198,800). Down payment: 15%, EGP 2,061,750. The remaining EGP 11,683,250 is payable over six years. Cash price, handover and maintenance on request. Exchange-rate equivalents are indicative. Prices and payment plans may change.
+
+Contact Rivermead Global Egypt for the floor plan and detailed payment schedule. The image shows chalets in the development.</en><ar>شاليه C-103 في مشروع إيل بايو بسهل حشيش، في الطابق الأول، بغرفتي نوم وإطلالة جزئية على البحر وإطلالة على النادي. استمتع بشروق الشمس من غرفة النوم الرئيسية. المساحة المبنية 116 م² بالإضافة إلى 17 م² من التراسات. السعر 13,745,000 جنيه مصري، والمقدم 15% بقيمة 2,061,750 جنيه، والباقي 11,683,250 جنيه على 6 سنوات. الأسعار وخطط السداد قابلة للتغيير. تواصل مع ريفرميد جلوبال مصر للحصول على المخطط وتفاصيل السداد. الصورة للمشروع.</ar></text>
+            </annex>
+        </desc>
+        <deal><currency>EGP</currency><price><sale><sum_total>13745000</sum_total></sale></price></deal>
+        <media><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/il-bayou-c-103-project.jpg</image></media>
     </ad>
 </root>
