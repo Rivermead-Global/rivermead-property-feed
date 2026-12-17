@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <root>
-    <date-generated>2026-12-17T11:29:00+00:00</date-generated>
+    <date-generated>2026-12-17T11:32:36+00:00</date-generated>
     <contacts>
         <name_company>Rivermead Global Egypt</name_company>
         <name_first>Anni</name_first>
@@ -4349,5 +4349,24 @@ Contact Rivermead Global Egypt for the floor plan and detailed payment schedule.
         </desc>
         <deal><currency>EGP</currency><price><sale><sum_total>13745000</sum_total></sale></price></deal>
         <media><image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/il-bayou-c-103-project.jpg</image></media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RIVERMEAD-GLORIA-211</external_id>
+        <geo><area_1>Red Sea Governorate</area_1><locality>Hurghada</locality><sublocality_1>Al Hilal</sublocality_1></geo>
+        <date><creation>2026-12-17T11:32:23+00:00</creation><updated>2026-12-17T11:32:23+00:00</updated></date>
+        <desc>
+            <interior><bedrooms>1</bedrooms><size_s_total_metric>62</size_s_total_metric></interior>
+            <annex>
+                <header><en>Gloria Boutique Hotel | Panoramic sea-view one-bedroom apartment, El Helal, Hurghada</en><ar>جلوريا بوتيك هوتيل | شقة بغرفة نوم وإطلالة بانورامية على البحر في الهلال بالغردقة</ar></header>
+                <text><en>A 62 m² one-bedroom apartment on the second floor of Gloria Boutique Hotel, directly on the beachfront in El Helal, Hurghada, with panoramic Red Sea views. Cash price EGP 5,859,000 (approx. €100,600 / £84,400), including a 25% cash discount. Instalment price EGP 7,812,000 (approx. €134,200 / £112,500). Pay 25% down (EGP 1,953,000) with the balance over four years interest-free. Expected handover within 18 months. One-time maintenance contribution at handover: EGP 781,200. Green Contract as stated in the offer. Planned private beach, two pools (one heated), beach volleyball, reception, lifts and 24/7 security. Prices, availability and payment plans may change. Images show the project visualisation and the actual unit layout.</en><ar>شقة بغرفة نوم واحدة بمساحة 62 مترًا مربعًا في الطابق الثاني في جلوريا بوتيك هوتيل بمنطقة الهلال بالغردقة، بإطلالة بانورامية على البحر الأحمر وموقع مباشر على الشاطئ. السعر النقدي 5,859,000 جنيه مصري بعد خصم 25٪. سعر التقسيط 7,812,000 جنيه، بمقدم 25٪ يعادل 1,953,000 جنيه والباقي على أربع سنوات دون فوائد. التسليم المتوقع خلال 18 شهرًا. وديعة الصيانة 781,200 جنيه عند الاستلام. شاطئ خاص وحماما سباحة أحدهما مدفأ ضمن مرافق المشروع المخططة. الأسعار وخطط السداد قابلة للتغيير.</ar></text>
+            </annex>
+        </desc>
+        <deal><currency>EGP</currency><price><sale><sum_total>5859000</sum_total></sale></price></deal>
+        <media>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/Gloria-211-Rivermead-EN.jpg</image>
+            <image>https://rivermeadglobalegypt.com/storage/1787/conversions/gloria-hurghada-gloria-seafront-beach-render-w1200.webp</image>
+        </media>
     </ad>
 </root>
