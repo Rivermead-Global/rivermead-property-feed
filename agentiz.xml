@@ -4309,7 +4309,7 @@ Prices and payment plans may change. Availability, discounts, fees and handover 
         <geo><area_1>Red Sea Governorate</area_1><locality>Safaga</locality></geo>
         <date><creation>2026-12-17T11:21:14+00:00</creation><updated>2026-12-17T11:21:14+00:00</updated></date>
         <desc>
-            <interior><size_s_total_metric>52</size_s_total_metric><bathrooms>1</bathrooms></interior>
+            <interior><bedrooms>1</bedrooms><size_s_total_metric>52</size_s_total_metric><bathrooms>1</bathrooms></interior>
             <annex>
                 <header><en>Pool-view apartment at Biscay Soma Bay, Ras Abu Soma</en></header>
                 <text><en>This 52 m² apartment at Biscay Soma Bay has one room, one bathroom and a view of the children’s pool. The instalment price is EGP 3,640,000 (about €62,200 / £52,000). Pay in full and the price falls to EGP 3,276,000 (about €56,000 / £46,800), a saving of EGP 364,000.
