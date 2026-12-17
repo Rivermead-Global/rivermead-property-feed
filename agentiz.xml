@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <root>
-    <date-generated>2026-12-16T13:00:48+00:00</date-generated>
+    <date-generated>2026-12-17T11:21:14+00:00</date-generated>
     <contacts>
         <name_company>Rivermead Global Egypt</name_company>
         <name_first>Anni</name_first>
@@ -4300,6 +4300,30 @@ Prices and payment plans may change. Availability, discounts, fees and handover 
         </deal>
         <media>
             <image>https://rivermeadglobalegypt.com/storage/1742/conversions/amarina-soul-hurghada-3-2-w1200.webp</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-BISCAY-G47-3</external_id>
+        <geo><area_1>Red Sea Governorate</area_1><locality>Safaga</locality></geo>
+        <date><creation>2026-12-17T11:21:14+00:00</creation><updated>2026-12-17T11:21:14+00:00</updated></date>
+        <desc>
+            <interior><size_s_total_metric>52</size_s_total_metric><bathrooms>1</bathrooms></interior>
+            <annex>
+                <header><en>Pool-view apartment at Biscay Soma Bay, Ras Abu Soma</en></header>
+                <text><en>This 52 m² apartment at Biscay Soma Bay has one room, one bathroom and a view of the children’s pool. The instalment price is EGP 3,640,000 (about €62,200 / £52,000). Pay in full and the price falls to EGP 3,276,000 (about €56,000 / £46,800), a saving of EGP 364,000.
+Choose from five quarterly plans. The two-year plan starts with EGP 364,000 down and eight quarterly instalments of EGP 409,500. Expected handover is in six months. A 10% maintenance deposit is due at handover. Ask Rivermead for the floor plan and current availability, quoting G47-3.
+
+Payment plans in EGP, down payment and quarterly instalment:
+2 years: 364,000 and 409,500. 3 years: 546,000 and 257,833.33. 4 years: 910,000 and 170,625. 5 years: 1,092,000 and 127,400. 6 years: 1,820,000 and 75,833.33.
+Rivermead Global Egypt. WhatsApp +20 110 070 7185. Phone +20 100 138 5145. Prices and payment plans may change. Currency equivalents are approximate.</en></text>
+            </annex>
+        </desc>
+        <deal><currency>EGP</currency><price><sale><sum_total>3640000</sum_total></sale></price></deal>
+        <media>
+            <image>https://rivermeadglobalegypt.com/storage/186/conversions/WhatsApp-Bild-2025-02-06-um-09.21.18_d109ef61-w1200.webp</image>
+            <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/Biscay-G47-3-EN.jpg</image>
         </media>
     </ad>
 </root>
