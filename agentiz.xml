@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <root>
-    <date-generated>2026-12-17T11:32:36+00:00</date-generated>
+    <date-generated>2026-12-17T20:08:35+00:00</date-generated>
     <contacts>
         <name_company>Rivermead Global Egypt</name_company>
         <name_first>Anni</name_first>
@@ -4367,6 +4367,30 @@ Contact Rivermead Global Egypt for the floor plan and detailed payment schedule.
         <media>
             <image>https://raw.githubusercontent.com/Rivermead-Global/rivermead-property-feed/main/Gloria-211-Rivermead-EN.jpg</image>
             <image>https://rivermeadglobalegypt.com/storage/1787/conversions/gloria-hurghada-gloria-seafront-beach-render-w1200.webp</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-PLATINUM-U443</external_id>
+        <geo><area_1>Red Sea Governorate</area_1><locality>Hurghada</locality><sublocality_1>Magawish</sublocality_1></geo>
+        <date><creation>2026-12-17T20:08:35+00:00</creation><updated>2026-12-17T20:08:35+00:00</updated></date>
+        <desc>
+            <interior><bedrooms>2</bedrooms><size_s_total_metric>106</size_s_total_metric><bathrooms>2</bathrooms></interior>
+            <constr><state>unfinished</state></constr>
+            <annex>
+                <header><en>Platinum Resort Hurghada | 106 m² two-bedroom apartment with beach access</en></header>
+                <text><en>Apartment 443 at Platinum Resort on Village Road, Hurghada, has approximately 106 m², two bedrooms, a living room and two bathrooms. Under this offer, owners’ beach access at Gravity Hotel Hurghada is included in the purchase contract. Handover is expected in around four months. The photos show the resort in December 2026.
+
+The regular price is EGP 7,287,500. With 10% off on instalments, the price is EGP 6,558,750 (approximately EUR 112,900 or GBP 94,500). The 25% down payment is EGP 1,639,687.50, followed by 10 quarterly payments of EGP 491,906.25 each. Cash price and maintenance fee on request. Prices and payment plans may change.
+
+Rivermead Global Egypt. For a floor plan or viewing, call +20 100 138 5145 or WhatsApp +20 110 070 7185.</en></text>
+            </annex>
+        </desc>
+        <deal><currency>EGP</currency><price><sale><sum_total>6558750</sum_total></sale></price></deal>
+        <media>
+            <image>https://rivermeadglobalegypt.com/storage/4216/conversions/platinum-resort-in-hurghada-construction-progress-december-b482e6e3-w1200.webp</image>
+            <image>https://rivermeadglobalegypt.com/storage/4215/conversions/platinum-resort-in-hurghada-construction-progress-december-18480ca0-w1200.webp</image>
         </media>
     </ad>
 </root>
