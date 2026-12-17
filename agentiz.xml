@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <root>
-    <date-generated>2026-12-17T20:08:35+00:00</date-generated>
+    <date-generated>2026-12-17T20:09:44+00:00</date-generated>
     <contacts>
         <name_company>Rivermead Global Egypt</name_company>
         <name_first>Anni</name_first>
@@ -4391,6 +4391,47 @@ Rivermead Global Egypt. For a floor plan or viewing, call +20 100 138 5145 or Wh
         <media>
             <image>https://rivermeadglobalegypt.com/storage/4216/conversions/platinum-resort-in-hurghada-construction-progress-december-b482e6e3-w1200.webp</image>
             <image>https://rivermeadglobalegypt.com/storage/4215/conversions/platinum-resort-in-hurghada-construction-progress-december-18480ca0-w1200.webp</image>
+        </media>
+    </ad>
+    <ad>
+        <deal_type>sale</deal_type>
+        <property_type>life_housing_apartment</property_type>
+        <external_id>RGE-RED-HILLS-L0-8D</external_id>
+        <geo>
+            <area_1>Red Sea Governorate</area_1>
+            <locality>Hurghada</locality>
+            <sublocality_1>Sahl Hasheesh</sublocality_1>
+        </geo>
+        <date>
+            <creation>2026-12-17T20:09:44+00:00</creation>
+            <updated>2026-12-17T20:09:44+00:00</updated>
+        </date>
+        <desc>
+            <interior>
+                <bedrooms>0</bedrooms>
+                <size_s_total_metric>60</size_s_total_metric>
+                <bathrooms>1</bathrooms>
+            </interior>
+            <annex>
+                <header><en>Studio with a private garden in Red Hills, Sahl Hasheesh</en></header>
+                <text><en>This studio offers 60 m² of gross floor area, a terrace and a 20 m² private garden. The resort has a pool. Reference L0-8D.
+
+Purchase price on either payment plan: EGP 6,800,000 (approx. €117,600 / £98,300). Cash price on request.
+
+5 years: EGP 680,000 down (10%), 20 quarterly instalments of EGP 272,000 and EGP 680,000 at handover.
+6 years: EGP 1,020,000 down (15%), 24 quarterly instalments of EGP 198,333.33 (rounded) and EGP 1,020,000 at handover.
+
+Handover is planned for around two years after signing. The EGP 680,000 maintenance deposit (10%) is due on 30 September 2028. Prices and payment plans may change. EUR and GBP figures are indicative.
+
+Rivermead Global Egypt · WhatsApp +20 110 070 7185 · Phone +20 100 138 5145 · rivermeadglobalegypt.com
+
+Images show project visualisations.</en></text>
+            </annex>
+        </desc>
+        <deal><currency>EGP</currency><price><sale><sum_total>6800000</sum_total></sale></price></deal>
+        <media>
+            <image>https://www.enzadevelopments.com/gallery-2.webp</image>
+            <image>https://www.enzadevelopments.com/gallery-1.webp</image>
         </media>
     </ad>
 </root>
